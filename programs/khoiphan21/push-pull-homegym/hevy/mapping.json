@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-18T01:30:30.365Z",
+  "generatedAt": "2026-06-18T02:48:42.700Z",
   "programSlugs": [
     "archer-pull-ups",
     "back-lever-tuck-hold",
@@ -20,13 +20,13 @@
     "nordic-curl",
     "overhead-band-triceps-extension",
     "pike-handstand-push-up",
-    "prone-incline-cable-y-raise",
     "prone-incline-dual-handle-triceps-kickback-floor",
     "reverse-grip-lat-pulldown-cable",
     "rings-hamstring-curl",
     "seated-dual-handle-shoulder-press",
     "sevens",
     "sissy-squat-weighted",
+    "standing-cable-y-raise",
     "standing-calf-raise",
     "straight-arm-band-pulldown",
     "supine-dual-handle-chest-fly",
@@ -37,8 +37,14 @@
     "weighted-dip",
     "weighted-pull-up"
   ],
-  "matched": 35,
-  "toCreate": [],
+  "matched": 34,
+  "toCreate": [
+    {
+      "slug": "standing-cable-y-raise",
+      "title": "Standing Cable Y-Raise",
+      "file": "exercises/standing-cable-y-raise.md"
+    }
+  ],
   "mapping": [
     {
       "slug": "archer-pull-ups",
@@ -171,13 +177,6 @@
       "repoTitle": "Pike Handstand Push-Up",
       "hevyId": "a416a14b-519b-4a6a-b7b6-949c3fb25997",
       "hevyTitle": "Pike Handstand Push-Up (elevated feet)",
-      "matchScore": 1
-    },
-    {
-      "slug": "prone-incline-cable-y-raise",
-      "repoTitle": "Prone Incline Cable Y-Raise",
-      "hevyId": "ec485033-7081-47a9-9cd8-5e5f3f9bb92e",
-      "hevyTitle": "Prone Incline Cable Y-Raise",
       "matchScore": 1
     },
     {

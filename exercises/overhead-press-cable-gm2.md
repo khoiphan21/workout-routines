@@ -9,4 +9,4 @@ Standing or high-kneeling overhead press on the Gym Monster 2 cable stack—same
 
 ## Prescription
 
-- **Optional Push B substitute:** 3x8, RPE 8-9, if you want more direct vertical pressing instead of the prone incline cable Y-raise.
+- **Optional Push B substitute:** 3x8, RPE 8-9, if you want more direct vertical pressing instead of the standing cable Y-raise.

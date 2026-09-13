@@ -192,9 +192,11 @@ Planned deloads help **fatigue**; they may **not** maximize **peak strength** in
   - D2: Wall Walks — 3x3
   - D3: Freestanding Handstand Hold — 3×15 s
   - _D1 → D2 → D3 with minimal rest; **60–75 s** after D3 before the next round. Chest stays close to the wall on D1; keep D2 controlled and regress to Wall Handstand Shoulder Taps — 3x6–10 total if needed; clean line on D3._
-- **Hypertrophy + Abs (Gym Monster 2)** — *same exercise count as Push A (warm-up + power + skill + 2 GM2 slots + crunch)*
-  - **H1–H2 (giant):** Prone Incline Cable Y-Raise — 3x12 → **Incline Bench Press (Cable, GM2)** — 3x12
-    _Same low incline bench setup; minimal rest between Y-raise and incline press; **60–75 s** after incline. Hamstrings: Nordic on Pull B; hammer curl: optional **Mini Push C** if you want extra arm volume._
+- **Hypertrophy + Abs (Gym Monster 2)** — *straight sets; no hypertrophy supersets on Push B*
+  - **H1:** Standing Cable Y-Raise — 3x12
+    _Straight sets; **60–75 s** between sets._
+  - **H2:** **Incline Bench Press (Cable, GM2)** — 3x12
+    _Straight sets after Y-raise; **60–75 s** between sets. Hamstrings: Nordic on Pull B; hammer curl: optional **Mini Push C** if you want extra arm volume._
   - **Overhead Triceps Extension (Cable)** — 3x15  
     _Single; **60–75 s** between sets._
   - Sevens — 1 circuit
@@ -248,7 +250,7 @@ _If a listed skill exceeds your level, select the appropriate progression ladder
 - **Push A:** Weighted Dip; Iron Cross Hold Progression; Pike Handstand Push-Up (elevated feet); Sissy Squat (weighted/BW); Seated Dual-Handle Shoulder Press (GM2); Lateral Raise (Cable, GM2); Supine Dual-Handle Chest Fly (GM2); Prone Incline Dual-Handle Triceps Kickback (Floor); Hollow Body Rock.
 - **Pull A:** Weighted Pull-Up; Front Lever Hold; Band-assisted High Pull-Up; Ring Row; Face Pull (GM2); Cable Row (GM2); Bicep Curl (Cable, GM2); Sevens.
 - **Conditioning:** Ring Row; Band Overhead Press; Bodyweight Split Squat; Hollow Body Rock; Jumping Jacks; Band Straight-Arm Pulldown; L-Sit Hold; V-Ups.
-- **Push B:** Barbell Bench Press (pause); Chest-to-Wall Handstand Hold; Wall Walks; Freestanding Handstand Hold; Prone Incline Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension (GM2); Sevens.
+- **Push B:** Barbell Bench Press (pause); Chest-to-Wall Handstand Hold; Wall Walks; Freestanding Handstand Hold; Standing Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension (GM2); Sevens.
 - **Pull B:** Muscle-Up; Archer Pull-Ups; Back Lever Tuck Hold; Nordic Curl; Seated Cable Row Wide Grip (GM2); Reverse Fly (GM2); Reverse Grip Lat Pulldown (Cable, GM2); Sevens.
 
 ## Key notes (selected)
@@ -297,7 +299,7 @@ _If a listed skill exceeds your level, select the appropriate progression ladder
 - Do calisthenics skills first (outside), then move to GM2 and complete the hypertrophy block **and Push A abs** without going back to the calisthenics station.
 - **Pull A:** Face Pull; Cable Row; Bicep Curl (Cable); Sevens.
 - **Push A:** Sissy Squat; Seated Dual-Handle Shoulder Press; Lateral Raise (Cable); Supine Dual-Handle Chest Fly; Prone Incline Dual-Handle Triceps Kickback (Floor); Hollow Body Rock (floor at GM2).
-- **Push B:** Prone Incline Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension; Sevens.
+- **Push B:** Standing Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension; Sevens.
 - **Pull B:** Seated Cable Row (Wide Grip); Reverse Fly; Reverse Grip Lat Pulldown; Sevens (paired blocks per day summary).
 
 ### Weekly hypertrophy balance (direct sets, Power Week)
