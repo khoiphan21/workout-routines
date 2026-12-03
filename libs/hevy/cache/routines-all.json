@@ -1,997 +1,12 @@
 {
-  "fetchedAt": "2026-06-14T21:43:30.349Z",
-  "count": 22,
+  "fetchedAt": "2026-12-03T12:14:53.723Z",
+  "count": 34,
   "data": [
-    {
-      "id": "7726497e-c526-4c30-9fe4-431e60861a03",
-      "title": "Mini Skill B: Levers",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:12.590Z",
-      "created_at": "2026-04-04T10:53:08.788Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Back Lever Tuck Hold",
-          "notes": "Mini routine — lever skill.\nWarm-up: 1x5 pull-ups + 1x10 band pull-aparts before starting.\nFront lever hold 3x12 s. Superset with back lever tuck; 60–75 s after back lever.",
-          "exercise_template_id": "d971f520-d176-47cc-8775-808a86b9856c",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 12,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 12,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 12,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Back Lever Tuck Hold",
-          "notes": "Back lever tuck hold 3x12 s (logged on front lever template). 60–75 s after each round.",
-          "exercise_template_id": "d971f520-d176-47cc-8775-808a86b9856c",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 12,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 12,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 12,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "99dd1f79-0c4b-4822-8e8c-367e7b177517",
-      "title": "Mini Skill A: Handstand",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:12.117Z",
-      "created_at": "2026-04-04T10:53:08.713Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Chest-to-Wall Handstand Hold",
-          "notes": "Mini routine — handstand skill.\nWarm-up: 1x10 band dislocates + wrist circles before starting.\n3x20–30 s. Superset with freestanding hold; 60–75 s after freestanding.",
-          "exercise_template_id": "3814de10-1893-43b5-8510-61b2e5aaaeb0",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 25,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 25,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 25,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Freestanding Handstand Hold",
-          "notes": "3x15 s. Clean line. 60–75 s after each round.",
-          "exercise_template_id": "1e929910-a921-4568-81fc-a04d2457a117",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 15,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 15,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 15,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "5935dc41-a6ea-44fa-b5b1-8e2d666b611c",
-      "title": "Mini Core: Crunch & L-Sit",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:11.651Z",
-      "created_at": "2026-04-04T10:53:08.603Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Cable Crunch",
-          "notes": "Mini routine — abs.\nNo warm-up needed.\n3x15 @ RPE 8–9. Superset with L-sit; 60 s after L-sit.",
-          "exercise_template_id": "23A48484",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "L-Sit Hold",
-          "notes": "3x15 s. Floor or low bars. 60 s after each round.",
-          "exercise_template_id": "6D54A050",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 15,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 15,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": null,
-              "distance_meters": null,
-              "duration_seconds": 15,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 60
-        }
-      ]
-    },
-    {
-      "id": "7d455c01-c3f8-479a-b2e9-f43eedef8229",
-      "title": "Mini Legs B: Sissy Squat & Ham Curl",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:11.188Z",
-      "created_at": "2026-04-04T10:53:08.524Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Sissy Squat (Weighted)",
-          "notes": "Mini routine — quads + hamstrings.\nWarm-up: 1x10 bodyweight squats before starting.\n3x12 @ RPE 8–9. Superset with ring ham curl; 60–75 s after ham curl.",
-          "exercise_template_id": "F5DEF1EB",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Hamstring Curl (Rings)",
-          "notes": "3x12 @ RPE 8–9. Supine/bridge on floor, heels in rings. 60–75 s after each round.",
-          "exercise_template_id": "b5440ed7-2280-4148-a624-fef61482edba",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "cf1ae873-9698-4da8-a200-c4bda8736ff1",
-      "title": "Mini Legs A: BSS & Calf Raise",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:10.715Z",
-      "created_at": "2026-04-04T10:53:08.446Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Bulgarian Split Squat",
-          "notes": "Mini routine — quads + calves.\nWarm-up: 1x10 bodyweight squats before starting.\n3x8/side @ RPE 8–9. Superset with calf raise; 60–75 s after calf raise.",
-          "exercise_template_id": "B5D3A742",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Standing Calf Raise",
-          "notes": "3x12 @ RPE 8–9. Floor or low block. 60–75 s after each round.",
-          "exercise_template_id": "06745E58",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "97294fea-5351-4d36-8b95-41182bfae2ef",
-      "title": "Mini Push C: Incline & Hammer Curl",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:10.270Z",
-      "created_at": "2026-04-04T10:53:08.359Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Incline Bench Press (Cable, Gym Monster 2)",
-          "notes": "Mini routine — upper chest + biceps.\nWarm-up: 1x8 at light weight before starting.\n3x12 @ RPE 8–9. Superset with hammer curl; 60–75 s after hammer curl.",
-          "exercise_template_id": "0bdabadd-dff1-40a8-8f3e-1f77e80daa10",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Hammer Curl (Cable)",
-          "notes": "3x12 @ RPE 8–9. 60–75 s after each round.",
-          "exercise_template_id": "36E8F14E",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "db508702-3307-4c95-8ad5-89cbc084c9df",
-      "title": "Mini Push B: OHP & Lateral Raise",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:09.810Z",
-      "created_at": "2026-04-04T10:53:08.280Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Band Overhead Press",
-          "notes": "Mini routine — shoulders (front + side delts).\nWarm-up: 1x10 band overhead press before starting.\n3x8 @ RPE 8–9. Superset with lateral raise; 60–75 s after lateral raise.",
-          "exercise_template_id": "c76b4dc2-1106-4a72-911f-44209a537b2c",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 8,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Lateral Raise (Cable)",
-          "notes": "3x12 @ RPE 8–9. 60–75 s after each round.",
-          "exercise_template_id": "BE289E45",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "7df16849-0bbf-4629-b6b7-d48486d40f12",
-      "title": "Mini Push A: Fly & Triceps",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:09.353Z",
-      "created_at": "2026-04-04T10:53:08.202Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Cable Fly Crossovers",
-          "notes": "Mini routine — chest + triceps.\nWarm-up: 1x10 band dislocates + 1x8 push-ups before starting.\n3x12 @ RPE 8–9. Superset with OH triceps extension; 60–75 s after extension.",
-          "exercise_template_id": "651F844C",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Overhead Triceps Extension (Cable)",
-          "notes": "3x15 @ RPE 8–9. 60–75 s after each round.",
-          "exercise_template_id": "B5EFBF9C",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "8fe33820-5254-438e-b913-58e91998f205",
-      "title": "Mini Pull C: Wide Row & Reverse Fly",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:08.884Z",
-      "created_at": "2026-04-04T10:53:08.117Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Seated Cable Row - Bar Wide Grip",
-          "notes": "Mini routine — back + rear delts.\nWarm-up: 1x10 band pull-aparts before starting.\n3x10 @ RPE 8–9. Superset with reverse fly; 60–75 s after reverse fly.",
-          "exercise_template_id": "C3BCABB3",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Rear Delt Reverse Fly (Cable)",
-          "notes": "3x15 @ RPE 8–9. 60–75 s after each round.",
-          "exercise_template_id": "C315DC2A",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "6463d062-65fe-48d9-9c19-5e17819a3a94",
-      "title": "Mini Pull B: Pulldown & Face Pull",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:08.424Z",
-      "created_at": "2026-04-04T10:53:08.047Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Straight Arm Lat Pulldown (Cable)",
-          "notes": "Mini routine — lats + rear delts.\nWarm-up: 1x10 band dislocates before starting.\n3x15 @ RPE 8–9. Superset with face pull; 60–75 s after face pull.",
-          "exercise_template_id": "D2387AB1",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Face Pull",
-          "notes": "3x15 @ RPE 8–9. 60–75 s after each round.",
-          "exercise_template_id": "BE640BA0",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
-    {
-      "id": "f5933ea9-bc65-4fcb-a9bb-dbe16352c503",
-      "title": "Mini Pull A: Row & Curl",
-      "folder_id": 2638884,
-      "updated_at": "2026-05-21T02:55:07.964Z",
-      "created_at": "2026-04-04T10:53:07.969Z",
-      "exercises": [
-        {
-          "index": 0,
-          "title": "Seated Cable Row - Bar Grip",
-          "notes": "Mini routine — back + biceps.\nWarm-up: 1x10 band pull-aparts before starting.\n3x10 @ RPE 8–9. Superset with bicep curl; 60–75 s after curl.",
-          "exercise_template_id": "F1D60854",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "warmup",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 3,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 0
-        },
-        {
-          "index": 1,
-          "title": "Bicep Curl (Cable)",
-          "notes": "3x12 @ RPE 8–9. 60–75 s after each round.",
-          "exercise_template_id": "ADA8623C",
-          "superset_id": 0,
-          "sets": [
-            {
-              "index": 0,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            }
-          ],
-          "rest_seconds": 75
-        }
-      ]
-    },
     {
       "id": "f46e5ba0-db0b-4d3e-a07d-36578a3593ab",
       "title": "Power Week - Day 5: Pull B",
       "folder_id": 2893630,
-      "updated_at": "2026-05-19T05:50:36.506Z",
+      "updated_at": "2026-06-18T01:24:31.498Z",
       "created_at": "2026-05-18T23:09:08.943Z",
       "exercises": [
         {
@@ -1311,7 +326,7 @@
         {
           "index": 8,
           "title": "Reverse Grip Lat Pulldown (Cable)",
-          "notes": "Hypertrophy H3: 3×15 submax (kneeling). If load-capped, use supinated chest-supported row. Giant with crunch.",
+          "notes": "Hypertrophy H3: 3×8 submax (kneeling). If load-capped, use supinated chest-supported row. Giant with crunch.",
           "exercise_template_id": "046E25A2",
           "superset_id": 3,
           "sets": [
@@ -1319,7 +334,7 @@
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -1328,7 +343,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -1337,7 +352,7 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -1347,34 +362,16 @@
         },
         {
           "index": 9,
-          "title": "Cable Crunch",
-          "notes": "Hypertrophy H4: 3×12. 60–75 s after crunch.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": 3,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -1388,7 +385,7 @@
       "id": "9c3a94b7-afbf-4c1c-a5db-e25df66b03d0",
       "title": "Power Week - Day 4: Push B",
       "folder_id": 2893630,
-      "updated_at": "2026-05-19T05:50:36.220Z",
+      "updated_at": "2026-06-18T01:24:25.544Z",
       "created_at": "2026-05-18T23:09:08.643Z",
       "exercises": [
         {
@@ -1818,34 +815,16 @@
         },
         {
           "index": 11,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3×15.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": null,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -1859,7 +838,7 @@
       "id": "a07edb4d-0a9f-4cb7-8626-f526a0c7f897",
       "title": "Power Week - Day 3: Conditioning",
       "folder_id": 2893630,
-      "updated_at": "2026-05-19T05:50:35.930Z",
+      "updated_at": "2026-06-18T01:24:19.598Z",
       "created_at": "2026-05-18T23:09:08.366Z",
       "exercises": [
         {
@@ -1994,34 +973,16 @@
         },
         {
           "index": 4,
-          "title": "Cable Crunch",
-          "notes": "Circuit: 20 controlled reps or slow tempo. 60–90 s after round.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": 0,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 20,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 20,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 20,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -2205,34 +1166,16 @@
         },
         {
           "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Finisher C2: 3×20. 60–75 s after crunches.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": 1,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 20,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 20,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 20,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -2246,7 +1189,7 @@
       "id": "b5cfc272-4663-48e9-ba10-3eb298b8da86",
       "title": "Power Week - Day 2: Pull A",
       "folder_id": 2893630,
-      "updated_at": "2026-05-19T05:50:35.651Z",
+      "updated_at": "2026-06-18T01:24:13.644Z",
       "created_at": "2026-05-18T23:09:08.085Z",
       "exercises": [
         {
@@ -2547,34 +1490,16 @@
         },
         {
           "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3×12.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": null,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -2588,7 +1513,7 @@
       "id": "c2b48f89-6ccd-45d8-bb65-ad7437832ee2",
       "title": "Power Week - Day 1: Push A",
       "folder_id": 2893630,
-      "updated_at": "2026-05-19T05:50:35.360Z",
+      "updated_at": "2026-06-18T01:24:07.675Z",
       "created_at": "2026-05-18T23:09:07.798Z",
       "exercises": [
         {
@@ -2898,34 +1823,16 @@
         },
         {
           "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3×15.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": null,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 15,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -2939,7 +1846,7 @@
       "id": "d2236b0b-d801-4b69-bd0f-9297545eb359",
       "title": "Power Week - Day 5: Pull B",
       "folder_id": 2910602,
-      "updated_at": "2026-05-21T22:12:24.724Z",
+      "updated_at": "2026-06-18T01:30:04.348Z",
       "created_at": "2026-05-21T22:12:24.724Z",
       "exercises": [
         {
@@ -3195,9 +2102,1761 @@
         {
           "index": 7,
           "title": "Reverse Grip Lat Pulldown (Cable)",
-          "notes": "Hypertrophy H3: 3×15 on lat pulldown (supinated/parallel grip)—supinated slot vs Pull A pronated work. Single; **60–75 s** between sets.",
+          "notes": "Hypertrophy H3: 3×8 on lat pulldown (supinated/parallel grip)—supinated slot vs Pull A pronated work. Single; **60–75 s** between sets.",
           "exercise_template_id": "046E25A2",
           "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 8,
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 1,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "8e2f59f6-4f7d-4e59-96bd-2c495f2a2ece",
+      "title": "Desk Break: Core (L-Sit & Sevens)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:27.020Z",
+      "created_at": "2026-12-03T12:14:27.020Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "L-Sit Hold",
+          "notes": "Quick wrist shake-out; 3x15 s on floor or low bars, submaximal clean lockouts; rest 60 s.",
+          "exercise_template_id": "6D54A050",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        },
+        {
+          "index": 1,
+          "title": "Sevens",
+          "notes": "Finish with 1 controlled circuit after L-Sits (straight sets, not supersetted): 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 s boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 s boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 1,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "35493eec-d031-4846-8b58-d5c5b271aa64",
+      "title": "Desk Break: Handstands",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:24.798Z",
+      "created_at": "2026-12-03T12:14:24.798Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Freestanding Handstand Hold",
+          "notes": "Warm-up (~2 min): wrist circles/leans + 1x10 band dislocates + 10 s kick-up feeler. Practice freestanding FIRST while fresh (3x15 s clean attempts); rest 60 s.",
+          "exercise_template_id": "1e929910-a921-4568-81fc-a04d2457a117",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 10,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        },
+        {
+          "index": 1,
+          "title": "Chest-to-Wall Handstand Hold",
+          "notes": "3x25 s line work after freestanding attempts. Chest close to wall, hollow ribs; rest 60-75 s.",
+          "exercise_template_id": "3814de10-1893-43b5-8510-61b2e5aaaeb0",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 25,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 25,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 25,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "ddb2832a-97a3-4e9b-9fc7-8fb866acb552",
+      "title": "Add-On: Legs B (Sissy & Ham Curl)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:22.070Z",
+      "created_at": "2026-12-03T12:14:22.070Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Sissy Squat (Weighted)",
+          "notes": "Priority lower-body add-on (antagonist quad + hamstring pair, zero GM2 setup; aim for Mon/Thu away from hard runs). Warm-up: 1x10 BW squats + 1 light feeler set. 3x12 @ RPE 8-9.",
+          "exercise_template_id": "F5DEF1EB",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Hamstring Curl (Rings)",
+          "notes": "3x12 @ RPE 8-9 supine bridge on floor, heels in rings, keep hips up. Rest 60-75 s after round.",
+          "exercise_template_id": "b5440ed7-2280-4148-a624-fef61482edba",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "1379ce10-d620-44a9-8d93-e0f7b075a24a",
+      "title": "Add-On: Legs A (BSS & Calves)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:19.611Z",
+      "created_at": "2026-12-03T12:14:19.611Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Bulgarian Split Squat (Cable, Gym Monster 2)",
+          "notes": "Priority lower-body add-on (aim for Mon/Thu away from Fri Quality & Sun 5K). Warm-up: 1x10 BW squats + 1 light cable warm-up set. GM2 floor platform + Smart PowerGrip handle (same-side hand as front leg). 3x8/side @ RPE 8-9.",
+          "exercise_template_id": "5191953b-d4ba-4633-a1a3-29757dfdad46",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Standing Calf Raise",
+          "notes": "3x12 @ RPE 8-9 on floor or low step/block, full bottom stretch + pause. Rest 60-75 s after round.",
+          "exercise_template_id": "06745E58",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "319a3d07-2ac0-4c0d-b3fc-b902ce678e56",
+      "title": "Running: Sunday 5K",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:27.833Z",
+      "created_at": "2026-09-13T22:07:44.783Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Running",
+          "notes": "Target 5,000 m at an easy-to-steady controlled effort (not an all-out race every week). Log actual time.",
+          "exercise_template_id": "AC1BB830",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": 5000,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        }
+      ]
+    },
+    {
+      "id": "965a2751-9f21-45ef-af51-9156746aca1c",
+      "title": "Running: Quality (30 min Intervals)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:27.554Z",
+      "created_at": "2026-09-13T22:07:39.117Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Running",
+          "notes": "~30 min total: 10 min easy -> 6 rounds of (1 min strong + 2 min easy) -> easy cooldown. Log actual distance and duration.",
+          "exercise_template_id": "AC1BB830",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 1800,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        }
+      ]
+    },
+    {
+      "id": "0b304f2b-efae-4c99-aa4e-5953337d5235",
+      "title": "Running: Easy (25 min)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:27.285Z",
+      "created_at": "2026-09-13T22:07:33.429Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Running",
+          "notes": "Target ~25 min conversational easy run (build within 20-30 min gradually). Log actual distance and duration.",
+          "exercise_template_id": "AC1BB830",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 1500,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        }
+      ]
+    },
+    {
+      "id": "7c952043-dd3f-41e1-91b2-8ef79f0cd426",
+      "title": "Day 5: Pull B - B4 (Rev Pulldown & Sevens)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:17.411Z",
+      "created_at": "2026-09-13T22:07:27.763Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Reverse Grip Lat Pulldown (Cable)",
+          "notes": "If standalone: 1 warm-up set at ~50% (skip if warm). H3: 3x8 @ RPE 8-9 supinated/parallel grip, straight sets, rest 60-75 s.",
+          "exercise_template_id": "046E25A2",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 1,
+          "title": "Sevens",
+          "notes": "One circuit: 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 1,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "9324830e-9d11-4871-b757-81c38e8688e6",
+      "title": "Day 5: Pull B - B3 (Wide Row & Reverse Fly)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:17.141Z",
+      "created_at": "2026-09-13T22:07:22.092Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Seated Cable Row - Bar Wide Grip",
+          "notes": "Priority add-on after Block 1 (upper back + rear delts). If standalone: 1x10 band pull-aparts + 1 warm-up set at ~50% (skip if warm). H1: 3x10 @ RPE 8-9.",
+          "exercise_template_id": "C3BCABB3",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Rear Delt Reverse Fly (Cable)",
+          "notes": "H2: 3x15 @ RPE 8-9 strict scapular control (intentional bar -> handle swap for upper-back/rear-delt pairing); rest 60-75 s after round.",
+          "exercise_template_id": "C315DC2A",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "67440c6b-5d74-4a2f-a258-a5a85c3de4d4",
+      "title": "Day 5: Pull B - B2 (Archer, Back Lever & Nordic)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:16.869Z",
+      "created_at": "2026-09-13T22:07:16.412Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Archer Pull-Up",
+          "notes": "Best done right after B1 while warm. If standalone: 2 min band pull-aparts + gentle skin-the-cat/biceps-tendon prep + 4 easy warm-up pull-ups before Back Lever (skip warm-up if already warm). S1a: 3x4/side controlled.",
+          "exercise_template_id": "cd92a721-419c-4693-9362-f642a5244143",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 4,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 4,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 4,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 4,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Back Lever Tuck Hold",
+          "notes": "S1b: 3x12 s clean line, 1-2 s in reserve. Do not run cold (high distal biceps tendon load). Rest 60-75 s after pair.",
+          "exercise_template_id": "87f5c5fe-6aaf-4249-ac9f-c63d960afed9",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 12,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 12,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 12,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 2,
+          "title": "Nordic Hamstrings Curls",
+          "notes": "S2: 1x4 slow partial/assisted feeler first, then 3x6 controlled eccentric (band-assist as needed). Own straight-set block; rest ~90 s.",
+          "exercise_template_id": "108D7A14",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 4,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 6,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 6,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 6,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 90
+        }
+      ]
+    },
+    {
+      "id": "b28f4f1c-dc35-4990-8d20-5fd11ec14443",
+      "title": "Day 5: Pull B - B1 (Bar Muscle-Up)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:16.597Z",
+      "created_at": "2026-09-13T22:07:10.734Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Warmup: General - Power Week",
+          "notes": "General warm-up for 7 min. Use the existing band and thoracic-mobility sequence.",
+          "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 420,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Bar Muscle Up",
+          "notes": "Power: 3x3 strict muscle-ups. Progressive ramp (3 warm-ups): 5 explosive chest-to-bar pull-ups, 3 band-assisted muscle-ups or transitions/dips, 1-2 crisp singles, then 3x3 work sets; rest 3-4 min.",
+          "exercise_template_id": "56baa3e4-c30c-4bd3-91f7-9974978ffbac",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 2,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 4,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 5,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 180
+        }
+      ]
+    },
+    {
+      "id": "705013b6-8bdd-4680-8ef3-f5c98ee0e330",
+      "title": "Day 4: Push B - B4 (Arms & Sevens)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:16.326Z",
+      "created_at": "2026-09-13T22:07:05.056Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Overhead Triceps Extension (Cable)",
+          "notes": "Same GM2 tricep rope for both moves (height-only change). If standalone: 1 light warm-up set (skip if warm). H3a: 3x15 @ RPE 8-9.",
+          "exercise_template_id": "B5EFBF9C",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Hammer Curl (Cable)",
+          "notes": "H3b: 3x12 @ RPE 8-9 antagonist pair on low pulley with same tricep rope (2nd weekly direct biceps slot). Rest 60-75 s after round.",
+          "exercise_template_id": "36E8F14E",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 2,
+          "title": "Sevens",
+          "notes": "One circuit: 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 1,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "19fd87c5-89f0-4b23-b1f7-f54acfdf96fb",
+      "title": "Day 4: Push B - B3 (Y-Raise & Incline)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:16.050Z",
+      "created_at": "2026-09-13T22:06:59.616Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Standing Cable Y-Raise",
+          "notes": "Priority add-on after Block 1 (shoulder health / lower traps). If standalone: 1 light warm-up set (skip if warm). H1: 3x12 thumbs up, ribs down, straight sets, rest 60-75 s.",
+          "exercise_template_id": "1579a463-3c6d-4e61-b9fe-80b0d1cfa1b7",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 1,
+          "title": "Incline Bench Press (Cable, Gym Monster 2)",
+          "notes": "1 warm-up set at ~50% if cold. H2: 3x12 @ RPE 8-9 low incline (~30-45 deg), straight sets, rest 60-75 s.",
+          "exercise_template_id": "0bdabadd-dff1-40a8-8f3e-1f77e80daa10",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "451e21cf-da8e-4dfc-bbab-6cf5bbe8cd84",
+      "title": "Day 4: Push B - B2 (Handstand Skills)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:15.779Z",
+      "created_at": "2026-09-13T22:06:54.170Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Freestanding Handstand Hold",
+          "notes": "If standalone: 2 min wrist circles/leans + band dislocates + 10 s kick-up feeler. D1: 3x15 s FIRST while fresh (straight sets); rest 60 s.",
+          "exercise_template_id": "1e929910-a921-4568-81fc-a04d2457a117",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 10,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 15,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        },
+        {
+          "index": 1,
+          "title": "Wall Walks",
+          "notes": "D2: 3x3 controlled walks (regress to Wall Handstand Shoulder Taps 3x6-10 total if needed); pair with D3.",
+          "exercise_template_id": "54b0404b-9549-4b59-9a23-fe44e1d94ebd",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 2,
+          "title": "Chest-to-Wall Handstand Hold",
+          "notes": "D3: 3x25 s clean line, chest close to wall; rest 60-75 s after round.",
+          "exercise_template_id": "3814de10-1893-43b5-8510-61b2e5aaaeb0",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 25,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 25,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 25,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "904b75eb-8592-4337-9ee5-a9f33d868d40",
+      "title": "Day 4: Push B - B1 (Paused Bench)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:15.507Z",
+      "created_at": "2026-09-13T22:06:48.725Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Warmup: General - Power Week",
+          "notes": "General warm-up for 7 min. Use the existing band and thoracic-mobility sequence.",
+          "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 420,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Bench Press (Barbell)",
+          "notes": "Power: 3x3 with a 2 s pause on the chest. Three warm-ups: empty bar x8-10, approximately 50% x3, approximately 70% x2. Rest 3-4 min between work sets.",
+          "exercise_template_id": "79D0BB3A",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 2,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 4,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 5,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 180
+        }
+      ]
+    },
+    {
+      "id": "863653d9-3d75-430c-b45b-43c0b43eebf3",
+      "title": "Day 2: Pull A - B4 (Biceps & Sevens)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:15.237Z",
+      "created_at": "2026-09-13T22:04:41.644Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Bicep Curl (Cable)",
+          "notes": "If standalone: 1 warm-up set at ~50% (skip if warm). H3: 3x12 @ RPE 8-9, straight sets, elbows still, rest 60-75 s.",
+          "exercise_template_id": "ADA8623C",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 1,
+          "title": "Sevens",
+          "notes": "One circuit: 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 1,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "061cce6e-ca23-41e6-a70c-ae058de57d67",
+      "title": "Day 2: Pull A - B3 (Face Pull & Row)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:14.971Z",
+      "created_at": "2026-09-13T22:04:36.214Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Face Pull",
+          "notes": "Priority add-on after Block 1 (shoulder health + horizontal pull). If standalone: 1x10 band pull-aparts + 1 light warm-up set (skip if warm). H1: 3x15 external rotation, no shrugging.",
+          "exercise_template_id": "BE640BA0",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 15,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Seated Cable Row - Bar Grip",
+          "notes": "H2: 3x10 @ RPE 8-9, stable torso and controlled squeeze. Rest 60-75 s after round.",
+          "exercise_template_id": "F1D60854",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "65d6b922-22d6-46b5-9cad-2d8c76280c4e",
+      "title": "Day 2: Pull A - B2 (Lever, High Pull & Row)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:14.701Z",
+      "created_at": "2026-09-13T22:04:30.795Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Front Lever Hold (Rings)",
+          "notes": "Best right after B1 while warm; if standalone, 2 min band pull-aparts + scap pull-ups + 1x6 s easy tuck feeler first (skip feeler if warm). B1: 3x12 s clean progression, 1-2 s in reserve.",
+          "exercise_template_id": "abc04808-44c4-4780-9128-7d0ed0042a91",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 6,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 12,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 12,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 12,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Band-assisted High Pull-Up",
+          "notes": "B2: 3x5 explosive high pull (without excessive kip). Rest 60-75 s after B2 before next round.",
+          "exercise_template_id": "463f2bbc-bc50-42ed-ba37-859ab0b4ea86",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 2,
+          "title": "Ring Row",
+          "notes": "B3: 3x5 own straight-set block after B1-B2 pair (not chained) for clean quality. Rigid plank, submaximal; rest 90-120 s between sets.",
+          "exercise_template_id": "f2fac51e-7700-42d9-8f10-8feee8c99d9b",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 120
+        }
+      ]
+    },
+    {
+      "id": "266e1e35-1a34-4f82-9d5a-a3ee71ee46f2",
+      "title": "Day 2: Pull A - B1 (Weighted Pull-Up)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:14.433Z",
+      "created_at": "2026-09-13T22:04:25.333Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Warmup: General - Power Week",
+          "notes": "General warm-up for 7 min. Use the existing band and thoracic-mobility sequence.",
+          "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 420,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Pull Up (Weighted)",
+          "notes": "Power: 3x3. Three warm-ups: bodyweight x5, light load x3, approximately 70% x2. Rest 3-4 min between work sets. Keep the first two work sets about 1 RIR.",
+          "exercise_template_id": "729237D1",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 2,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 4,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 5,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 180
+        }
+      ]
+    },
+    {
+      "id": "0f26a72f-d785-41a7-90b5-6692e076c5fe",
+      "title": "Day 1: Push A - B4 (Chest, Tri & Hollow)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:14.162Z",
+      "created_at": "2026-09-13T22:04:19.926Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Supine Dual-Handle Chest Fly",
+          "notes": "If standalone: 1x10 band dislocates + 1 warm-up set at ~50% (skip if warm). H3: 3x12 supine floor fly on GM2 yoga mat (low dual handles), controlled stretch.",
+          "exercise_template_id": "1082a484-f9f5-44f6-97f0-be76223b87c1",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 10,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
+          "notes": "H4: 3x15 prone floor kickback on same GM2 low dual-handle setup. Keep upper arm stable; rest 60-75 s after round.",
+          "exercise_template_id": "230db9e3-3129-4208-a0e6-88a2dc606866",
+          "superset_id": 0,
           "sets": [
             {
               "index": 0,
@@ -3230,11 +3889,232 @@
           "rest_seconds": 75
         },
         {
-          "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3×12 finisher at cable station.",
-          "exercise_template_id": "23A48484",
+          "index": 2,
+          "title": "Hollow Rock",
+          "notes": "Abs: 3x20 s. Keep low back pressed down and stop before position breaks.",
+          "exercise_template_id": "970ADF87",
           "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 20,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 20,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 20,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 60
+        }
+      ]
+    },
+    {
+      "id": "0ea1064f-5c6d-4e5b-835e-42c5b42b5113",
+      "title": "Day 1: Push A - B3 (Shoulders)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:13.889Z",
+      "created_at": "2026-09-13T22:04:14.512Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Seated Dual-Handle Shoulder Press",
+          "notes": "If standalone: 1x10 band dislocates + 1 warm-up set at ~50% (skip if warm). H1: 3x8 @ RPE 8-9, controlled range.",
+          "exercise_template_id": "774fc480-3aca-4ada-9af9-7a819378aac5",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Lateral Raise (Cable)",
+          "notes": "H2: 3x8 strict @ RPE 8-9; reduce load if shoulder shrugs or torso swings. Rest 60-75 s after round.",
+          "exercise_template_id": "BE289E45",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 8,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        }
+      ]
+    },
+    {
+      "id": "a9d6c5b0-ec94-46fe-9aee-f218affdda07",
+      "title": "Day 1: Push A - B2 (Iron Cross, Pike & Sissy)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:13.609Z",
+      "created_at": "2026-09-13T22:04:09.333Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Iron Cross Hold Progression",
+          "notes": "Best right after B1 while warm; if standalone, 2 min band dislocates/external rotations + scap pushes + 1x5 s easy feeler first (skip feeler if warm). A1: 3x10 s clean line, 1-2 s in reserve.",
+          "exercise_template_id": "9f7e20e1-81a6-4621-b715-701c60ac75b9",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 5,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 10,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 10,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 10,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Pike Handstand Push-Up (elevated feet)",
+          "notes": "A2: 3 sets, 5/3/3 reps. Move directly to A3 with controlled reps.",
+          "exercise_template_id": "a416a14b-519b-4a6a-b7b6-949c3fb25997",
+          "superset_id": 0,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 2,
+          "title": "Sissy Squat (Weighted)",
+          "notes": "A3: 3x12 controlled range (do 1x8 bodyweight feeler first if cold). Keep knee position controlled; rest 60-75 s after A3.",
+          "exercise_template_id": "F5DEF1EB",
+          "superset_id": 0,
           "sets": [
             {
               "index": 0,
@@ -3264,21 +4144,21 @@
               "custom_metric": null
             }
           ],
-          "rest_seconds": 60
+          "rest_seconds": 75
         }
       ]
     },
     {
-      "id": "3b12149c-577a-4539-96e1-a77b423a002a",
-      "title": "Power Week - Day 5: Pull B",
-      "folder_id": null,
-      "updated_at": "2026-05-22T02:37:56.121Z",
-      "created_at": "2026-03-22T22:50:51.101Z",
+      "id": "ecc947c2-68e5-4dcf-8488-767d2c4f29a0",
+      "title": "Day 1: Push A - B1 (Weighted Dip)",
+      "folder_id": 3638040,
+      "updated_at": "2026-12-03T12:14:13.329Z",
+      "created_at": "2026-09-13T22:04:04.137Z",
       "exercises": [
         {
           "index": 0,
           "title": "Warmup: General - Power Week",
-          "notes": "Pull–Push Home Gym — Power Week\n\nHypertrophy finish: Gym Monster 2 cable block (60 s between moves; complete at GM2 without returning to calisthenics station).\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2, ~85% × 1. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
+          "notes": "General warm-up for 7 min. Use the existing band and thoracic-mobility sequence.",
           "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
           "superset_id": null,
           "sets": [
@@ -3289,6 +4169,98 @@
               "reps": null,
               "distance_meters": null,
               "duration_seconds": 420,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        },
+        {
+          "index": 1,
+          "title": "Weighted Dip",
+          "notes": "Power: 3x3. Three warm-ups: bodyweight x5, light load x3, approximately 70% x2. Rest 3-4 min between work sets. Keep the first two work sets about 1 RIR.",
+          "exercise_template_id": "f38313ef-01ce-4d91-8700-e12b2d7e9f84",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 5,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 1,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 2,
+              "type": "warmup",
+              "weight_kg": null,
+              "reps": 2,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 3,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 4,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
+              "index": 5,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 3,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 180
+        }
+      ]
+    },
+    {
+      "id": "3b12149c-577a-4539-96e1-a77b423a002a",
+      "title": "Power Week - Day 5: Pull B",
+      "folder_id": null,
+      "updated_at": "2026-06-26T04:21:52.011Z",
+      "created_at": "2026-03-22T22:50:51.101Z",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Warmup: General - Power Week",
+          "notes": "Pull–Push Home Gym — Power Week\n\nHypertrophy finish: Gym Monster 2 cable block (60 s between moves; complete at GM2 without returning to calisthenics station).\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
+          "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 191,
               "custom_metric": null
             }
           ],
@@ -3314,7 +4286,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 3,
+              "reps": 2,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3528,7 +4500,7 @@
         {
           "index": 7,
           "title": "Reverse Grip Lat Pulldown (Cable)",
-          "notes": "Hypertrophy H3: 3x15 vertical pull on GM2 (supinated/parallel)—supinated slot vs Pull A pronated work. Single; **60–75 s** between sets.",
+          "notes": "Hypertrophy H3: 3x8 vertical pull on GM2 (supinated/parallel)—supinated slot vs Pull A pronated work. Single; **60–75 s** between sets.",
           "exercise_template_id": "046E25A2",
           "superset_id": null,
           "sets": [
@@ -3536,7 +4508,7 @@
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3545,7 +4517,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3554,7 +4526,7 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3564,34 +4536,16 @@
         },
         {
           "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3x12 finisher.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": null,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 12,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3605,13 +4559,13 @@
       "id": "2290be71-c3b4-4cb6-8c93-9352a3365470",
       "title": "Power Week - Day 4: Push B",
       "folder_id": null,
-      "updated_at": "2026-05-21T02:50:59.637Z",
+      "updated_at": "2026-12-03T12:14:36.252Z",
       "created_at": "2026-03-22T22:50:51.021Z",
       "exercises": [
         {
           "index": 0,
           "title": "Warmup: General - Power Week",
-          "notes": "Pull–Push Home Gym — Power Week\n\nHypertrophy finish: Gym Monster 2 cable block (60 s between moves; complete at GM2 without returning to calisthenics station).\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2, ~85% × 1. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
+          "notes": "Pull–Push Home Gym — Power Week\n\nHypertrophy finish: Gym Monster 2 cable block (60 s between moves; complete at GM2 without returning to calisthenics station).\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
           "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
           "superset_id": null,
           "sets": [
@@ -3630,7 +4584,7 @@
         {
           "index": 1,
           "title": "Bench Press (Barbell)",
-          "notes": "Power: 3x3 with 2 s pause on chest each rep. ~85–90% crisp triple, ~1 RIR on first 2 sets. Ramp: empty bar × 8–10, ~50% × 3, ~70% × 2, ~85% × 1, then work sets. Rest 3–4 min.",
+          "notes": "Power: 3x3 with 2 s pause on chest each rep. ~85–90% crisp triple, ~1 RIR on first 2 sets. Ramp: empty bar × 8–10, ~50% × 3, ~70% × 2, then work sets. Rest 3–4 min.",
           "exercise_template_id": "79D0BB3A",
           "superset_id": null,
           "sets": [
@@ -3663,9 +4617,9 @@
             },
             {
               "index": 3,
-              "type": "warmup",
+              "type": "normal",
               "weight_kg": null,
-              "reps": 1,
+              "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3687,25 +4641,16 @@
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
-            },
-            {
-              "index": 6,
-              "type": "normal",
-              "weight_kg": null,
-              "reps": 3,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
             }
           ],
           "rest_seconds": 180
         },
         {
           "index": 2,
-          "title": "Chest-to-Wall Handstand Hold",
-          "notes": "Handstand giant D1: Chest-to-wall hold ~25 s ×3. Then D2 → D3; 60–75 s after freestanding each round.",
-          "exercise_template_id": "3814de10-1893-43b5-8510-61b2e5aaaeb0",
-          "superset_id": 0,
+          "title": "Freestanding Handstand Hold",
+          "notes": "Handstand skill D1: Freestanding HS 3x15 s FIRST while fresh (straight sets); rest 60 s between sets.",
+          "exercise_template_id": "1e929910-a921-4568-81fc-a04d2457a117",
+          "superset_id": null,
           "sets": [
             {
               "index": 0,
@@ -3713,7 +4658,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 25,
+              "duration_seconds": 15,
               "custom_metric": null
             },
             {
@@ -3722,7 +4667,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 25,
+              "duration_seconds": 15,
               "custom_metric": null
             },
             {
@@ -3731,17 +4676,17 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 25,
+              "duration_seconds": 15,
               "custom_metric": null
             }
           ],
-          "rest_seconds": 0
+          "rest_seconds": 60
         },
         {
           "index": 3,
-          "title": "Handstand Push Up",
-          "notes": "Handstand giant D2: Wall HSPU 3x3. Then D3 freestanding; 60–75 s after D3.",
-          "exercise_template_id": "90B04F96",
+          "title": "Wall Walks",
+          "notes": "Handstand pair D2: Wall Walks 3x3 for line strength and control. Regress to Wall Handstand Shoulder Taps 3x6-10 total if needed. Move to D3 with minimal rest.",
+          "exercise_template_id": "54b0404b-9549-4b59-9a23-fe44e1d94ebd",
           "superset_id": 0,
           "sets": [
             {
@@ -3776,9 +4721,9 @@
         },
         {
           "index": 4,
-          "title": "Freestanding Handstand Hold",
-          "notes": "Handstand giant D3: Freestanding HS 15 s ×3. End of handstand triplet—60–75 s after this before hypertrophy.",
-          "exercise_template_id": "1e929910-a921-4568-81fc-a04d2457a117",
+          "title": "Chest-to-Wall Handstand Hold",
+          "notes": "Handstand pair D3: Chest-to-wall hold 3x25 s (clean line, chest close to wall). Rest 60-75 s after each round before hypertrophy.",
+          "exercise_template_id": "3814de10-1893-43b5-8510-61b2e5aaaeb0",
           "superset_id": 0,
           "sets": [
             {
@@ -3787,7 +4732,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 15,
+              "duration_seconds": 25,
               "custom_metric": null
             },
             {
@@ -3796,7 +4741,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 15,
+              "duration_seconds": 25,
               "custom_metric": null
             },
             {
@@ -3805,7 +4750,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 15,
+              "duration_seconds": 25,
               "custom_metric": null
             }
           ],
@@ -3813,16 +4758,16 @@
         },
         {
           "index": 5,
-          "title": "Overhead Press (Cable, Gym Monster 2)",
-          "notes": "Hypertrophy H1: 3x8 GM2 cable OHP (standing or tall kneel). Giant with incline next—minimal rest between H1 and H2; **60–75 s** after incline.",
-          "exercise_template_id": "8917a840-6edb-498e-a59c-bae2b2da5eaa",
-          "superset_id": 2,
+          "title": "Standing Cable Y-Raise",
+          "notes": "Hypertrophy H1: 3x12 standing cable Y-raise on GM2. Use light load, thumbs up, raise in a Y, and keep ribs down. Straight sets; rest 60-75 s between sets.",
+          "exercise_template_id": "1579a463-3c6d-4e61-b9fe-80b0d1cfa1b7",
+          "superset_id": null,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 8,
+              "reps": 12,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3831,7 +4776,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 8,
+              "reps": 12,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3840,20 +4785,20 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 8,
+              "reps": 12,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
             }
           ],
-          "rest_seconds": 0
+          "rest_seconds": 75
         },
         {
           "index": 6,
           "title": "Incline Bench Press (Cable, Gym Monster 2)",
-          "notes": "Hypertrophy H2: 3x12 low incline on bench with GM2 cables (~30–45°). End of OHP + incline giant.",
+          "notes": "Hypertrophy H2: 3x12 low incline on bench with GM2 cables (~30-45 degrees). Straight sets after standing cable Y-raise; rest 60-75 s between sets.",
           "exercise_template_id": "0bdabadd-dff1-40a8-8f3e-1f77e80daa10",
-          "superset_id": 2,
+          "superset_id": null,
           "sets": [
             {
               "index": 0,
@@ -3888,9 +4833,9 @@
         {
           "index": 7,
           "title": "Overhead Triceps Extension (Cable)",
-          "notes": "Hypertrophy H3: 3x15 long-head triceps. Single after OHP/incline giant—**60–75 s** between sets.",
+          "notes": "Hypertrophy H3a: 3x15 long-head triceps on GM2 high pulley with tricep rope. Superset with Hammer Curl (same rope, height-only change); 0 s rest before H3b.",
           "exercise_template_id": "B5EFBF9C",
-          "superset_id": null,
+          "superset_id": 1,
           "sets": [
             {
               "index": 0,
@@ -3920,20 +4865,20 @@
               "custom_metric": null
             }
           ],
-          "rest_seconds": 75
+          "rest_seconds": 0
         },
         {
           "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3x15. Single finisher.",
-          "exercise_template_id": "23A48484",
-          "superset_id": null,
+          "title": "Hammer Curl (Cable)",
+          "notes": "Hypertrophy H3b: 3x12 @ RPE 8-9 antagonist pair on GM2 low pulley using the same tricep rope (2nd weekly direct biceps slot). Rest 60-75 s after each round.",
+          "exercise_template_id": "36E8F14E",
+          "superset_id": 1,
           "sets": [
             {
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 12,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3942,7 +4887,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 12,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3951,7 +4896,26 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 15,
+              "reps": 12,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 75
+        },
+        {
+          "index": 9,
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -3965,13 +4929,13 @@
       "id": "7ecd730a-e4a5-4b46-8b6c-5d439c22fbae",
       "title": "Power Week - Day 3: Conditioning",
       "folder_id": null,
-      "updated_at": "2026-05-21T02:50:59.174Z",
+      "updated_at": "2026-06-18T01:26:27.043Z",
       "created_at": "2026-03-22T22:50:50.947Z",
       "exercises": [
         {
           "index": 0,
           "title": "Warmup: General - Power Week",
-          "notes": "Pull–Push Home Gym — Power Week\n\nDay 3 conditioning — steady HR RPE 5–7. Complete the band warm-up below, then follow circuit / EMOM / L-sit / V-up notes on the following exercises.\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2, ~85% × 1. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
+          "notes": "Pull–Push Home Gym — Power Week\n\nDay 3 conditioning — steady HR RPE 5–7. Complete the band warm-up below, then follow circuit / EMOM / L-sit / V-up notes on the following exercises.\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
           "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
           "superset_id": null,
           "sets": [
@@ -4352,13 +5316,13 @@
       "id": "34ae88da-9701-440f-90eb-f0eabba0d149",
       "title": "Power Week - Day 2: Pull A",
       "folder_id": null,
-      "updated_at": "2026-06-11T23:49:21.450Z",
+      "updated_at": "2026-08-20T22:59:08.780Z",
       "created_at": "2025-09-17T09:19:54.685Z",
       "exercises": [
         {
           "index": 0,
           "title": "Warmup: General - Power Week",
-          "notes": "Pull–Push Home Gym — Power Week\n\nHypertrophy finish: Gym Monster 2 cable block (60 s between moves; complete at GM2 without returning to calisthenics station).\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2, ~85% × 1. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
+          "notes": "Pull–Push Home Gym — Power Week\n\nHypertrophy finish: Gym Monster 2 cable block (60 s between moves; complete at GM2 without returning to calisthenics station).\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
           "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
           "superset_id": null,
           "sets": [
@@ -4368,7 +5332,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 295,
+              "duration_seconds": 263,
               "custom_metric": null
             }
           ],
@@ -4421,7 +5385,7 @@
               "index": 4,
               "type": "normal",
               "weight_kg": 20,
-              "reps": 2,
+              "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4430,7 +5394,7 @@
               "index": 5,
               "type": "normal",
               "weight_kg": 20,
-              "reps": 2,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4469,7 +5433,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 12,
+              "duration_seconds": 10,
               "custom_metric": null
             }
           ],
@@ -4504,7 +5468,7 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 5,
+              "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4523,7 +5487,7 @@
               "index": 0,
               "type": "normal",
               "weight_kg": null,
-              "reps": 4,
+              "reps": 2,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4532,7 +5496,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 3,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4541,7 +5505,7 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 2,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4559,7 +5523,7 @@
             {
               "index": 0,
               "type": "normal",
-              "weight_kg": 18,
+              "weight_kg": 22,
               "reps": 15,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4568,7 +5532,7 @@
             {
               "index": 1,
               "type": "normal",
-              "weight_kg": 18,
+              "weight_kg": 22,
               "reps": 15,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4577,8 +5541,8 @@
             {
               "index": 2,
               "type": "normal",
-              "weight_kg": 18,
-              "reps": 15,
+              "weight_kg": 22,
+              "reps": 11,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4596,7 +5560,7 @@
             {
               "index": 0,
               "type": "normal",
-              "weight_kg": 55,
+              "weight_kg": 50,
               "reps": 10,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4605,8 +5569,8 @@
             {
               "index": 1,
               "type": "normal",
-              "weight_kg": 55,
-              "reps": 7,
+              "weight_kg": 50,
+              "reps": 6,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4615,7 +5579,7 @@
               "index": 2,
               "type": "normal",
               "weight_kg": 50,
-              "reps": 7,
+              "reps": 5,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4643,7 +5607,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": 20,
-              "reps": 12,
+              "reps": 6,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4662,34 +5626,16 @@
         },
         {
           "index": 8,
-          "title": "Cable Crunch",
-          "notes": "Abs: 3x12.",
-          "exercise_template_id": "23A48484",
+          "title": "Sevens",
+          "notes": "Abs: 1 circuit of Sevens. 7 leg raises -> 7 bicycle crunches -> 7 leg raises -> 7 bicycle crunches -> 7 seconds boat hold -> 7 leg raises -> 7 side-to-side toe touches -> 7 leg raises -> 7 side-to-side toe touches -> 7 seconds boat hold.",
+          "exercise_template_id": "6588a05c-644a-480d-b52f-c1fd674ea12f",
           "superset_id": null,
           "sets": [
             {
               "index": 0,
               "type": "normal",
-              "weight_kg": 28,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
-              "type": "normal",
-              "weight_kg": 28,
-              "reps": 12,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 2,
-              "type": "normal",
-              "weight_kg": 28,
-              "reps": 12,
+              "weight_kg": null,
+              "reps": 1,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4703,13 +5649,13 @@
       "id": "56f0ba52-32c4-4b8e-bc5e-8d7cebad42b6",
       "title": "Power Week - Day 1: Push A",
       "folder_id": null,
-      "updated_at": "2026-06-10T22:53:06.749Z",
+      "updated_at": "2026-08-24T01:46:09.624Z",
       "created_at": "2025-09-21T12:43:00.028Z",
       "exercises": [
         {
           "index": 0,
           "title": "Warmup: General - Power Week",
-          "notes": "Pull–Push Home Gym — Power Week\n\nFlow: calisthenics (power + skills + sissy squat) → GM2 cable block + hollow rock abs. Do not return to rings/bar after GM2 starts.\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2, ~85% × 1. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
+          "notes": "Pull–Push Home Gym — Power Week\n\nFlow: calisthenics (power + skills + sissy squat) → GM2 cable block + hollow rock abs. Do not return to rings/bar after GM2 starts.\n\nPower triples: ~85–90% of today's best triple; 1 RIR on the first 2 work sets. Do not superset power work.\n\nSkills / holds: pick a level with clean positions and 1–2 s in reserve on timed holds.\n\nGeneral warm-up (~7 min, log as duration):\nBand Pull-Aparts — 1x10; Band Dislocates — 1x10; Banded Scapular Protraction — 1x10; Banded Shoulder External Rotation — 1x10; Banded One-Arm Triceps Overhead Press — 1x10 per side; Banded RDLs — 1x10; Banded Bent-Over Rows — 1x10; Banded Squat to Press — 1x10; Quadruped Thoracic Rotation — 1x10 per side.\n\nPower ramp (first heavy lift only): weighted pull-up / weighted dip — bodyweight × 5, light × 3, ~70% × 2; bench — empty bar × 8–10, ~50% × 3, ~70% × 2. Rest 3–4 min on power work.\n\nSee programs/khoiphan21/push-pull-homegym for progression, tempo/volume week rules, and skill ladders.",
           "exercise_template_id": "04239eef-517b-4299-905a-275cc4c5125f",
           "superset_id": null,
           "sets": [
@@ -4719,7 +5665,7 @@
               "weight_kg": null,
               "reps": null,
               "distance_meters": null,
-              "duration_seconds": 322,
+              "duration_seconds": 248,
               "custom_metric": null
             }
           ],
@@ -4744,7 +5690,7 @@
             {
               "index": 1,
               "type": "warmup",
-              "weight_kg": 5,
+              "weight_kg": 15,
               "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4753,7 +5699,7 @@
             {
               "index": 2,
               "type": "warmup",
-              "weight_kg": 15,
+              "weight_kg": 20,
               "reps": 2,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4762,7 +5708,7 @@
             {
               "index": 3,
               "type": "normal",
-              "weight_kg": 20,
+              "weight_kg": 25,
               "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4771,7 +5717,7 @@
             {
               "index": 4,
               "type": "normal",
-              "weight_kg": 20,
+              "weight_kg": 25,
               "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4780,7 +5726,7 @@
             {
               "index": 5,
               "type": "normal",
-              "weight_kg": 20,
+              "weight_kg": 25,
               "reps": 3,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4792,7 +5738,7 @@
         {
           "index": 2,
           "title": "Iron Cross Hold Progression",
-          "notes": "Skill superset A1: 3x10 s iron cross progression. Then A2 with minimal rest. 60–75 s after A2 before next round.",
+          "notes": "Skill tri-set A1: 3x10 s iron cross progression. Then A2 and A3 with minimal rest. 60-75 s after A3 before next round.",
           "exercise_template_id": "9f7e20e1-81a6-4621-b715-701c60ac75b9",
           "superset_id": 0,
           "sets": [
@@ -4829,7 +5775,7 @@
         {
           "index": 3,
           "title": "Pike Handstand Push-Up (elevated feet)",
-          "notes": null,
+          "notes": "Skill tri-set A2: elevated pike handstand push-up. Then A3 with minimal rest.",
           "exercise_template_id": "a416a14b-519b-4a6a-b7b6-949c3fb25997",
           "superset_id": 0,
           "sets": [
@@ -4846,7 +5792,7 @@
               "index": 1,
               "type": "normal",
               "weight_kg": null,
-              "reps": 3,
+              "reps": 5,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4855,20 +5801,20 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 3,
+              "reps": 5,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
             }
           ],
-          "rest_seconds": 75
+          "rest_seconds": 0
         },
         {
           "index": 4,
           "title": "Sissy Squat (Weighted)",
-          "notes": "Quad pre-GM2: 3×12 (sissy stand; plate/belt or GM2 floor-platform cable). Single exercise—60–75 s between sets. Then start GM2 block (no return to rings/bar).",
+          "notes": "Skill/quad tri-set A3: 3x12 (sissy stand; plate/belt or GM2 floor-platform cable). Rest 60-75 s after this exercise before the next round. Then start GM2 block (no return to rings/bar).",
           "exercise_template_id": "F5DEF1EB",
-          "superset_id": null,
+          "superset_id": 0,
           "sets": [
             {
               "index": 0,
@@ -4892,7 +5838,7 @@
               "index": 2,
               "type": "normal",
               "weight_kg": null,
-              "reps": 12,
+              "reps": 7,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4902,15 +5848,15 @@
         },
         {
           "index": 5,
-          "title": "Bulgarian Split Squat",
-          "notes": "Hypertrophy H1: 3×8/side on GM2 floor platform (both sides). Superset with lateral raise (same anchor zone); 0 s before H2; 60–75 s after H2 each round.",
-          "exercise_template_id": "B5D3A742",
+          "title": "Seated Dual-Handle Shoulder Press",
+          "notes": "Hypertrophy H1: 3x8 seated dual-handle shoulder press on GM2. Superset with lateral raise; 0 s before H2; 60-75 s after H2 each round.",
+          "exercise_template_id": "774fc480-3aca-4ada-9af9-7a819378aac5",
           "superset_id": 2,
           "sets": [
             {
               "index": 0,
               "type": "normal",
-              "weight_kg": 25,
+              "weight_kg": 20,
               "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4919,8 +5865,8 @@
             {
               "index": 1,
               "type": "normal",
-              "weight_kg": 25,
-              "reps": 8,
+              "weight_kg": 20,
+              "reps": 5,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4928,7 +5874,7 @@
             {
               "index": 2,
               "type": "normal",
-              "weight_kg": 25,
+              "weight_kg": 20,
               "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
@@ -4940,15 +5886,15 @@
         {
           "index": 6,
           "title": "Lateral Raise (Cable)",
-          "notes": "Hypertrophy H2: 3×12 side delt on GM2 floor platform (both sides). Paired with BSS—same anchor zone; 60–75 s after this exercise each round.",
+          "notes": "Hypertrophy H2: 3x8 side delt on GM2. Paired with seated dual-handle shoulder press; 60-75 s after this exercise each round.",
           "exercise_template_id": "BE289E45",
           "superset_id": 2,
           "sets": [
             {
               "index": 0,
               "type": "normal",
-              "weight_kg": 7,
-              "reps": 12,
+              "weight_kg": 9,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4956,8 +5902,8 @@
             {
               "index": 1,
               "type": "normal",
-              "weight_kg": 7,
-              "reps": 12,
+              "weight_kg": 9,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4965,8 +5911,8 @@
             {
               "index": 2,
               "type": "normal",
-              "weight_kg": 7,
-              "reps": 12,
+              "weight_kg": 9,
+              "reps": 8,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -4976,22 +5922,13 @@
         },
         {
           "index": 7,
-          "title": "Cable Fly Crossovers",
-          "notes": "Hypertrophy H3: 3×12 mid pulleys (handles). Giant with OH triceps extension—swap to high pulley + rope for H4; 60–75 s after H4.",
-          "exercise_template_id": "651F844C",
+          "title": "Supine Dual-Handle Chest Fly",
+          "notes": "Hypertrophy H3: 3x12 supine dual-handle chest fly on GM2. Giant with prone incline dual-handle triceps kickback; 60-75 s after H4.",
+          "exercise_template_id": "1082a484-f9f5-44f6-97f0-be76223b87c1",
           "superset_id": 3,
           "sets": [
             {
               "index": 0,
-              "type": "normal",
-              "weight_kg": 15,
-              "reps": 10,
-              "distance_meters": null,
-              "duration_seconds": null,
-              "custom_metric": null
-            },
-            {
-              "index": 1,
               "type": "normal",
               "weight_kg": 15,
               "reps": 8,
@@ -5000,10 +5937,19 @@
               "custom_metric": null
             },
             {
+              "index": 1,
+              "type": "normal",
+              "weight_kg": 15,
+              "reps": 7,
+              "distance_meters": null,
+              "duration_seconds": null,
+              "custom_metric": null
+            },
+            {
               "index": 2,
               "type": "normal",
-              "weight_kg": 13,
-              "reps": 12,
+              "weight_kg": 15,
+              "reps": 4,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -5013,16 +5959,16 @@
         },
         {
           "index": 8,
-          "title": "Overhead Triceps Extension (Cable)",
-          "notes": "Hypertrophy H4: 3×15 long-head triceps (high pulley, rope). End of fly + tri pair; 60–75 s after extension.",
-          "exercise_template_id": "B5EFBF9C",
+          "title": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
+          "notes": "Hypertrophy H4: 3x15 prone incline dual-handle triceps kickback from the floor. End of fly + triceps pair; 60-75 s after kickback.",
+          "exercise_template_id": "230db9e3-3129-4208-a0e6-88a2dc606866",
           "superset_id": 3,
           "sets": [
             {
               "index": 0,
               "type": "normal",
-              "weight_kg": 15,
-              "reps": 11,
+              "weight_kg": 5,
+              "reps": 15,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -5030,8 +5976,8 @@
             {
               "index": 1,
               "type": "normal",
-              "weight_kg": 13,
-              "reps": 10,
+              "weight_kg": 5,
+              "reps": 15,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null
@@ -5039,8 +5985,8 @@
             {
               "index": 2,
               "type": "normal",
-              "weight_kg": 11,
-              "reps": 8,
+              "weight_kg": 5,
+              "reps": 15,
               "distance_meters": null,
               "duration_seconds": null,
               "custom_metric": null

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-06-18T01:30:08.487Z",
+  "generatedAt": "2026-12-03T12:14:32.108Z",
   "hevyTemplateCount": 457,
   "repoExerciseCount": 49,
-  "matched": 72,
+  "matched": 73,
   "toCreate": [],
   "mapping": [
     {
@@ -418,6 +418,13 @@
       "repoTitle": "Split Squat (Smith Machine)",
       "hevyId": "c98c728c-195f-45e6-9480-727a57d9da85",
       "hevyTitle": "Split Squat (Smith Machine)",
+      "matchScore": 1
+    },
+    {
+      "slug": "standing-cable-y-raise",
+      "repoTitle": "Standing Cable Y-Raise",
+      "hevyId": "1579a463-3c6d-4e61-b9fe-80b0d1cfa1b7",
+      "hevyTitle": "Standing Cable Y-Raise",
       "matchScore": 1
     },
     {
