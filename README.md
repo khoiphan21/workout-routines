@@ -13,7 +13,7 @@ This repository builds **exercise programs** and a **collection of exercises + i
 
 - **User:** khoiphan21 (primary account for publishing)
 - **API key:** Stored in `HEVY_API_KEY_KHOIPHAN21` environment variable
-- **Programs:** [Push–Pull Home Gym](/programs/khoiphan21/push-pull-homegym), [Push–Pull Gym Monster 2](/programs/khoiphan21/push-pull-gym-monster-2)
+- **Programs:** [Push–Pull Home Gym](/programs/khoiphan21/push-pull-homegym), [Power Week Micro Sessions](/programs/khoiphan21/power-week-homegym-micro), [Push–Pull Gym Monster 2](/programs/khoiphan21/push-pull-gym-monster-2)
 
 ## Structure
 

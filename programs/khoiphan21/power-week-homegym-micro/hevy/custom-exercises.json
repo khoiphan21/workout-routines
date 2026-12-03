@@ -1,0 +1,172 @@
+{
+  "archer-pull-ups": {
+    "title": "Archer Pull-Up",
+    "exerciseType": "reps_only",
+    "equipmentCategory": "none",
+    "muscleGroup": "lats",
+    "otherMuscles": []
+  },
+  "back-lever-tuck-hold": {
+    "title": "Back Lever Tuck Hold",
+    "exerciseType": "duration",
+    "equipmentCategory": "suspension",
+    "muscleGroup": "lats",
+    "otherMuscles": [
+      "abdominals",
+      "lower_back"
+    ]
+  },
+  "band-assisted-high-pull-up": {
+    "title": "Band-assisted High Pull-Up",
+    "exerciseType": "bodyweight_assisted_reps",
+    "equipmentCategory": "resistance_band",
+    "muscleGroup": "lats",
+    "otherMuscles": [
+      "upper_back",
+      "biceps",
+      "shoulders"
+    ]
+  },
+  "bar-muscle-up": {
+    "title": "Bar Muscle Up",
+    "exerciseType": "bodyweight_reps",
+    "equipmentCategory": "none",
+    "muscleGroup": "lats",
+    "otherMuscles": [
+      "chest",
+      "shoulders",
+      "triceps"
+    ]
+  },
+  "bulgarian-split-squat-cable-gm2": {
+    "title": "Bulgarian Split Squat (Cable, Gym Monster 2)",
+    "exerciseType": "weight_reps",
+    "equipmentCategory": "machine",
+    "muscleGroup": "quadriceps",
+    "otherMuscles": [
+      "glutes",
+      "hamstrings"
+    ]
+  },
+  "chest-to-wall-handstand-hold": {
+    "title": "Chest-to-Wall Handstand Hold",
+    "exerciseType": "duration",
+    "equipmentCategory": "none",
+    "muscleGroup": "shoulders",
+    "otherMuscles": [
+      "triceps",
+      "abdominals"
+    ]
+  },
+  "freestanding-handstand-hold": {
+    "title": "Freestanding Handstand Hold",
+    "exerciseType": "duration",
+    "equipmentCategory": "none",
+    "muscleGroup": "shoulders",
+    "otherMuscles": [
+      "triceps",
+      "abdominals"
+    ]
+  },
+  "incline-bench-press-cable-gm2": {
+    "title": "Incline Bench Press (Cable, Gym Monster 2)",
+    "exerciseType": "weight_reps",
+    "equipmentCategory": "machine",
+    "muscleGroup": "chest",
+    "otherMuscles": [
+      "shoulders",
+      "triceps"
+    ]
+  },
+  "iron-cross-hold-progression": {
+    "title": "Iron Cross Hold Progression",
+    "exerciseType": "duration",
+    "equipmentCategory": "suspension",
+    "muscleGroup": "chest",
+    "otherMuscles": []
+  },
+  "pike-handstand-push-up": {
+    "title": "Pike Handstand Push-Up (elevated feet)",
+    "exerciseType": "reps_only",
+    "equipmentCategory": "none",
+    "muscleGroup": "shoulders",
+    "otherMuscles": [
+      "triceps"
+    ]
+  },
+  "prone-incline-dual-handle-triceps-kickback-floor": {
+    "title": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
+    "exerciseType": "weight_reps",
+    "equipmentCategory": "machine",
+    "muscleGroup": "triceps",
+    "otherMuscles": []
+  },
+  "ring-row": {
+    "title": "Ring Row",
+    "exerciseType": "reps_only",
+    "equipmentCategory": "suspension",
+    "muscleGroup": "lats",
+    "otherMuscles": [
+      "biceps"
+    ]
+  },
+  "rings-hamstring-curl": {
+    "title": "Hamstring Curl (Rings)",
+    "exerciseType": "reps_only",
+    "equipmentCategory": "suspension",
+    "muscleGroup": "hamstrings",
+    "otherMuscles": []
+  },
+  "seated-dual-handle-shoulder-press": {
+    "title": "Seated Dual-Handle Shoulder Press",
+    "exerciseType": "weight_reps",
+    "equipmentCategory": "machine",
+    "muscleGroup": "shoulders",
+    "otherMuscles": [
+      "triceps"
+    ]
+  },
+  "sevens": {
+    "title": "Sevens",
+    "exerciseType": "reps_only",
+    "equipmentCategory": "none",
+    "muscleGroup": "abdominals",
+    "otherMuscles": []
+  },
+  "standing-cable-y-raise": {
+    "title": "Standing Cable Y-Raise",
+    "exerciseType": "weight_reps",
+    "equipmentCategory": "machine",
+    "muscleGroup": "shoulders",
+    "otherMuscles": [
+      "traps",
+      "upper_back"
+    ]
+  },
+  "supine-dual-handle-chest-fly": {
+    "title": "Supine Dual-Handle Chest Fly",
+    "exerciseType": "weight_reps",
+    "equipmentCategory": "machine",
+    "muscleGroup": "chest",
+    "otherMuscles": [
+      "shoulders"
+    ]
+  },
+  "wall-walks": {
+    "title": "Wall Walks",
+    "exerciseType": "reps_only",
+    "equipmentCategory": "none",
+    "muscleGroup": "shoulders",
+    "otherMuscles": [
+      "triceps",
+      "abdominals"
+    ]
+  },
+  "warmup-general-power-week": {
+    "title": "Warmup: General - Power Week",
+    "exerciseType": "duration",
+    "equipmentCategory": "resistance_band",
+    "muscleGroup": "other",
+    "otherMuscles": []
+  }
+}

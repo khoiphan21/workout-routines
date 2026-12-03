@@ -1,0 +1,241 @@
+{
+  "generatedAt": "2026-12-03T12:14:08.656Z",
+  "programSlugs": [
+    "archer-pull-ups",
+    "back-lever-tuck-hold",
+    "band-assisted-high-pull-up",
+    "bar-muscle-up",
+    "barbell-bench-press",
+    "bulgarian-split-squat-cable-gm2",
+    "cable-lateral-raise",
+    "chest-to-wall-handstand-hold",
+    "freestanding-handstand-hold",
+    "hollow-body-rock",
+    "incline-bench-press-cable-gm2",
+    "iron-cross-hold-progression",
+    "l-sit-hold",
+    "nordic-curl",
+    "pike-handstand-push-up",
+    "prone-incline-dual-handle-triceps-kickback-floor",
+    "reverse-grip-lat-pulldown-cable",
+    "ring-row",
+    "rings-hamstring-curl",
+    "seated-dual-handle-shoulder-press",
+    "sevens",
+    "sissy-squat-weighted",
+    "standing-cable-y-raise",
+    "standing-calf-raise",
+    "supine-dual-handle-chest-fly",
+    "wall-walks",
+    "warmup-general-power-week",
+    "weighted-dip",
+    "weighted-pull-up"
+  ],
+  "matched": 29,
+  "toCreate": [],
+  "mapping": [
+    {
+      "slug": "archer-pull-ups",
+      "repoTitle": "Archer Pull-Up",
+      "hevyId": "cd92a721-419c-4693-9362-f642a5244143",
+      "hevyTitle": "Archer Pull-Up",
+      "matchScore": 1
+    },
+    {
+      "slug": "back-lever-tuck-hold",
+      "repoTitle": "Back Lever Tuck Hold",
+      "hevyId": "87f5c5fe-6aaf-4249-ac9f-c63d960afed9",
+      "hevyTitle": "Back Lever Tuck Hold",
+      "matchScore": 1
+    },
+    {
+      "slug": "band-assisted-high-pull-up",
+      "repoTitle": "Band-assisted High Pull-Up",
+      "hevyId": "463f2bbc-bc50-42ed-ba37-859ab0b4ea86",
+      "hevyTitle": "Band-assisted High Pull-Up",
+      "matchScore": 1
+    },
+    {
+      "slug": "bar-muscle-up",
+      "repoTitle": "Bar Muscle Up",
+      "hevyId": "56baa3e4-c30c-4bd3-91f7-9974978ffbac",
+      "hevyTitle": "Bar Muscle Up",
+      "matchScore": 1
+    },
+    {
+      "slug": "barbell-bench-press",
+      "repoTitle": "Barbell Bench Press",
+      "hevyId": "79D0BB3A",
+      "hevyTitle": "Bench Press (Barbell)",
+      "matchScore": 1
+    },
+    {
+      "slug": "bulgarian-split-squat-cable-gm2",
+      "repoTitle": "Bulgarian Split Squat (Cable, Gym Monster 2)",
+      "hevyId": "5191953b-d4ba-4633-a1a3-29757dfdad46",
+      "hevyTitle": "Bulgarian Split Squat (Cable, Gym Monster 2)",
+      "matchScore": 1
+    },
+    {
+      "slug": "cable-lateral-raise",
+      "repoTitle": "Lateral Raise (Cable)",
+      "hevyId": "BE289E45",
+      "hevyTitle": "Lateral Raise (Cable)",
+      "matchScore": 1
+    },
+    {
+      "slug": "chest-to-wall-handstand-hold",
+      "repoTitle": "Chest-to-Wall Handstand Hold",
+      "hevyId": "3814de10-1893-43b5-8510-61b2e5aaaeb0",
+      "hevyTitle": "Chest-to-Wall Handstand Hold",
+      "matchScore": 1
+    },
+    {
+      "slug": "freestanding-handstand-hold",
+      "repoTitle": "Freestanding Handstand Hold",
+      "hevyId": "1e929910-a921-4568-81fc-a04d2457a117",
+      "hevyTitle": "Freestanding Handstand Hold",
+      "matchScore": 1
+    },
+    {
+      "slug": "hollow-body-rock",
+      "repoTitle": "Hollow Body Rock",
+      "hevyId": "970ADF87",
+      "hevyTitle": "Hollow Rock",
+      "matchScore": 0.85
+    },
+    {
+      "slug": "incline-bench-press-cable-gm2",
+      "repoTitle": "Incline Bench Press (Cable, Gym Monster 2)",
+      "hevyId": "0bdabadd-dff1-40a8-8f3e-1f77e80daa10",
+      "hevyTitle": "Incline Bench Press (Cable, Gym Monster 2)",
+      "matchScore": 1
+    },
+    {
+      "slug": "iron-cross-hold-progression",
+      "repoTitle": "Iron Cross Hold Progression",
+      "hevyId": "9f7e20e1-81a6-4621-b715-701c60ac75b9",
+      "hevyTitle": "Iron Cross Hold Progression",
+      "matchScore": 1
+    },
+    {
+      "slug": "l-sit-hold",
+      "repoTitle": "L-Sit Hold",
+      "hevyId": "6D54A050",
+      "hevyTitle": "L-Sit Hold",
+      "matchScore": 1
+    },
+    {
+      "slug": "nordic-curl",
+      "repoTitle": "Nordic Curl",
+      "hevyId": "108D7A14",
+      "hevyTitle": "Nordic Hamstrings Curls",
+      "matchScore": 0.9
+    },
+    {
+      "slug": "pike-handstand-push-up",
+      "repoTitle": "Pike Handstand Push-Up (elevated feet)",
+      "hevyId": "a416a14b-519b-4a6a-b7b6-949c3fb25997",
+      "hevyTitle": "Pike Handstand Push-Up (elevated feet)",
+      "matchScore": 1
+    },
+    {
+      "slug": "prone-incline-dual-handle-triceps-kickback-floor",
+      "repoTitle": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
+      "hevyId": "230db9e3-3129-4208-a0e6-88a2dc606866",
+      "hevyTitle": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
+      "matchScore": 1
+    },
+    {
+      "slug": "reverse-grip-lat-pulldown-cable",
+      "repoTitle": "Reverse Grip Lat Pulldown (Cable)",
+      "hevyId": "046E25A2",
+      "hevyTitle": "Reverse Grip Lat Pulldown (Cable)",
+      "matchScore": 1
+    },
+    {
+      "slug": "ring-row",
+      "repoTitle": "Ring Row",
+      "hevyId": "f2fac51e-7700-42d9-8f10-8feee8c99d9b",
+      "hevyTitle": "Ring Row",
+      "matchScore": 1
+    },
+    {
+      "slug": "rings-hamstring-curl",
+      "repoTitle": "Hamstring Curl (Rings)",
+      "hevyId": "b5440ed7-2280-4148-a624-fef61482edba",
+      "hevyTitle": "Hamstring Curl (Rings)",
+      "matchScore": 1
+    },
+    {
+      "slug": "seated-dual-handle-shoulder-press",
+      "repoTitle": "Seated Dual-Handle Shoulder Press",
+      "hevyId": "774fc480-3aca-4ada-9af9-7a819378aac5",
+      "hevyTitle": "Seated Dual-Handle Shoulder Press",
+      "matchScore": 1
+    },
+    {
+      "slug": "sevens",
+      "repoTitle": "Sevens",
+      "hevyId": "6588a05c-644a-480d-b52f-c1fd674ea12f",
+      "hevyTitle": "Sevens",
+      "matchScore": 1
+    },
+    {
+      "slug": "sissy-squat-weighted",
+      "repoTitle": "Sissy Squat (Weighted)",
+      "hevyId": "F5DEF1EB",
+      "hevyTitle": "Sissy Squat (Weighted)",
+      "matchScore": 1
+    },
+    {
+      "slug": "standing-cable-y-raise",
+      "repoTitle": "Standing Cable Y-Raise",
+      "hevyId": "1579a463-3c6d-4e61-b9fe-80b0d1cfa1b7",
+      "hevyTitle": "Standing Cable Y-Raise",
+      "matchScore": 1
+    },
+    {
+      "slug": "standing-calf-raise",
+      "repoTitle": "Standing Calf Raise",
+      "hevyId": "06745E58",
+      "hevyTitle": "Standing Calf Raise",
+      "matchScore": 1
+    },
+    {
+      "slug": "supine-dual-handle-chest-fly",
+      "repoTitle": "Supine Dual-Handle Chest Fly",
+      "hevyId": "1082a484-f9f5-44f6-97f0-be76223b87c1",
+      "hevyTitle": "Supine Dual-Handle Chest Fly",
+      "matchScore": 1
+    },
+    {
+      "slug": "wall-walks",
+      "repoTitle": "Wall Walks",
+      "hevyId": "54b0404b-9549-4b59-9a23-fe44e1d94ebd",
+      "hevyTitle": "Wall Walks",
+      "matchScore": 1
+    },
+    {
+      "slug": "warmup-general-power-week",
+      "repoTitle": "Warmup: General - Power Week",
+      "hevyId": "04239eef-517b-4299-905a-275cc4c5125f",
+      "hevyTitle": "Warmup: General - Power Week",
+      "matchScore": 1
+    },
+    {
+      "slug": "weighted-dip",
+      "repoTitle": "Weighted Dip",
+      "hevyId": "f38313ef-01ce-4d91-8700-e12b2d7e9f84",
+      "hevyTitle": "Weighted Dip",
+      "matchScore": 1
+    },
+    {
+      "slug": "weighted-pull-up",
+      "repoTitle": "Weighted Pull-Up",
+      "hevyId": "729237D1",
+      "hevyTitle": "Pull Up (Weighted)",
+      "matchScore": 1
+    }
+  ]
+}
