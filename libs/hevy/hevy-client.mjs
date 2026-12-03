@@ -146,7 +146,10 @@ export async function fetchAllPaginated(path, params = {}) {
     allItems.push(...arr);
 
     const total = data.total ?? data.totalCount ?? data.count;
-    if (total != null && allItems.length >= total) {
+    const pageCount = data.page_count ?? data.pageCount;
+    if (pageCount != null && page >= pageCount) {
+      hasMore = false;
+    } else if (total != null && allItems.length >= total) {
       hasMore = false;
     } else if (arr.length < pageSize) {
       hasMore = false;
@@ -205,6 +208,7 @@ export async function tryUpdateRoutine(routineId, payload) {
         sets: (ex.sets ?? []).map((s) => {
           const set = { type: s.type ?? 'normal' };
           if (s.reps != null) set.reps = s.reps;
+          if (s.distanceMeters != null) set.distance_meters = s.distanceMeters;
           if (s.durationSeconds != null) set.duration_seconds = s.durationSeconds;
           if (s.weightKg != null) set.weight_kg = s.weightKg;
           return set;
@@ -283,6 +287,7 @@ export async function createRoutine(payload) {
         sets: (ex.sets ?? []).map((s) => {
           const set = { type: s.type ?? 'normal' };
           if (s.reps != null) set.reps = s.reps;
+          if (s.distanceMeters != null) set.distance_meters = s.distanceMeters;
           if (s.durationSeconds != null) set.duration_seconds = s.durationSeconds;
           if (s.weightKg != null) set.weight_kg = s.weightKg;
           return set;
@@ -330,6 +335,7 @@ export async function updateRoutine(routineId, payload) {
         sets: (ex.sets ?? []).map((s) => {
           const set = { type: s.type ?? 'normal' };
           if (s.reps != null) set.reps = s.reps;
+          if (s.distanceMeters != null) set.distance_meters = s.distanceMeters;
           if (s.durationSeconds != null) set.duration_seconds = s.durationSeconds;
           if (s.weightKg != null) set.weight_kg = s.weightKg;
           return set;

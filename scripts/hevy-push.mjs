@@ -46,6 +46,7 @@ export function parsePushArgs(argv) {
   const flags = new Set();
   const positional = [];
   let forceCreateSlug = null;
+  let onlyRoutineTitle = null;
   let iKnowRecreate = false;
 
   for (let i = 0; i < argv.length; i++) {
@@ -53,6 +54,11 @@ export function parsePushArgs(argv) {
     if (a === '--force-create') {
       flags.add(a);
       forceCreateSlug = argv[i + 1] && !argv[i + 1].startsWith('-') ? argv[++i] : null;
+    } else if (a === '--only-routine') {
+      onlyRoutineTitle = argv[i + 1] && !argv[i + 1].startsWith('-') ? argv[++i] : null;
+      if (!onlyRoutineTitle) {
+        throw new Error('--only-routine requires an exact routine title');
+      }
     } else if (a.startsWith('-')) {
       flags.add(a);
       if (a === '--i-know-recreate') iKnowRecreate = true;
@@ -71,6 +77,7 @@ export function parsePushArgs(argv) {
     skipReconcile: flags.has('--skip-reconcile'),
     allowDuplicateRoutines: flags.has('--allow-duplicate-routines'),
     forceCreateSlug,
+    onlyRoutineTitle,
     iKnowRecreate,
   };
 }
@@ -84,6 +91,7 @@ function hevyExerciseToPayload(ex) {
     sets: (ex.sets ?? []).map((s) => {
       const out = { type: s.type ?? 'normal' };
       if (s.reps != null) out.reps = s.reps;
+      if (s.distance_meters != null) out.distanceMeters = s.distance_meters;
       if (s.duration_seconds != null) out.durationSeconds = s.duration_seconds;
       if (s.weight_kg != null) out.weightKg = s.weight_kg;
       return out;
@@ -407,6 +415,19 @@ function applyResolvedTemplateIds(routinesDoc, titleToTemplateId) {
   return next;
 }
 
+function mergeRoutineUpdates(routinesDoc, updatedDoc) {
+  const next = JSON.parse(JSON.stringify(routinesDoc));
+  const updatedByTitle = new Map((updatedDoc.data ?? []).map((routine) => [routine.title, routine]));
+
+  for (const routine of next.data ?? []) {
+    const updated = updatedByTitle.get(routine.title);
+    if (updated) Object.assign(routine, updated);
+  }
+
+  next.fetchedAt = new Date().toISOString();
+  return next;
+}
+
 /**
  * Push one program bundle to Hevy.
  * @param {string} programArg - program slug or path
@@ -421,6 +442,7 @@ function applyResolvedTemplateIds(routinesDoc, titleToTemplateId) {
  * @param {boolean} [options.iKnowRecreate]
  * @param {boolean} [options.skipReconcile]
  * @param {boolean} [options.allowDuplicateRoutines]
+ * @param {string} [options.onlyRoutineTitle] - update only one exact routine title
  * @param {boolean} [options.skipValidation]
  * @param {boolean} [options.refreshCacheAfter]
  */
@@ -438,6 +460,7 @@ export async function runPush(programArg, options = {}) {
   const recreateRoutines = options.recreateRoutines ?? false;
   const skipReconcile = options.skipReconcile ?? false;
   const allowDuplicateRoutines = options.allowDuplicateRoutines ?? false;
+  const onlyRoutineTitle = options.onlyRoutineTitle ?? null;
   const forceCreateSlug = options.forceCreateSlug ?? null;
   const iKnowRecreate = options.iKnowRecreate ?? false;
   const refreshCacheAfter = options.refreshCacheAfter ?? true;
@@ -454,6 +477,7 @@ export async function runPush(programArg, options = {}) {
 
   console.log(`Program: ${manifest.id} (${programDir})`);
   if (dryRun) console.log('Dry run — no API writes');
+  if (onlyRoutineTitle) console.log(`Scoped routine push: ${onlyRoutineTitle}`);
   if (recreateRoutines) {
     console.log('--recreate-routines: will clear local routine ids before reconcile');
   }
@@ -494,6 +518,20 @@ export async function runPush(programArg, options = {}) {
     assertBundleValid(bundle, { templateIndex: index });
   }
 
+  let routinesToPush = routines;
+  if (onlyRoutineTitle) {
+    const matches = (routines.data ?? []).filter((routine) => routine.title === onlyRoutineTitle);
+    if (matches.length !== 1) {
+      throw new Error(
+        `Expected exactly one routine titled "${onlyRoutineTitle}" in ${manifest.id}; found ${matches.length}`
+      );
+    }
+    routinesToPush = {
+      ...JSON.parse(JSON.stringify(routines)),
+      data: JSON.parse(JSON.stringify(matches)),
+    };
+  }
+
   if (!dryRun || fetch) getHevyApiKey();
 
   const account = loadAccountMapping(manifest.account);
@@ -516,7 +554,7 @@ export async function runPush(programArg, options = {}) {
   const titleToTemplateId = buildTitleToTemplateId(index);
 
   if (!skipReconcile) {
-    const stats = await reconcileRoutines(routines, manifest, {
+    const stats = await reconcileRoutines(routinesToPush, manifest, {
       recreate: recreateRoutines,
       skipApiCheck: dryRun,
       allowDuplicateRoutines,
@@ -528,12 +566,15 @@ export async function runPush(programArg, options = {}) {
     console.log('Skipping routine reconcile (--skip-reconcile)');
   }
 
-  await ensureRoutineFolders(routines, manifest, dryRun);
-  const idUpdates = await pushRoutines(routines, manifest, titleToTemplateId, dryRun);
+  await ensureRoutineFolders(routinesToPush, manifest, dryRun);
+  const idUpdates = await pushRoutines(routinesToPush, manifest, titleToTemplateId, dryRun);
 
   if (!dryRun) {
-    let routinesNext = applyRoutineIds(routines, idUpdates);
+    let routinesNext = applyRoutineIds(routinesToPush, idUpdates);
     routinesNext = applyResolvedTemplateIds(routinesNext, titleToTemplateId);
+    if (onlyRoutineTitle) {
+      routinesNext = mergeRoutineUpdates(routines, routinesNext);
+    }
     routinesNext.fetchedAt = new Date().toISOString();
     routinesNext.source = `programs/${manifest.account}/${manifest.id}`;
 
@@ -576,6 +617,7 @@ async function main() {
     iKnowRecreate: args.iKnowRecreate,
     skipReconcile: args.skipReconcile,
     allowDuplicateRoutines: args.allowDuplicateRoutines,
+    onlyRoutineTitle: args.onlyRoutineTitle,
   });
 }
 
