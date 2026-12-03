@@ -6,6 +6,8 @@ A 5-day split built for a **calisthenics station** (bar, rings, bench, bands) pl
 
 **Commercial gym (World Gym)?** See [Push–Pull @ World Gym](../push-pull-world-gym/) — Pull B with muscle-up power and commercial cable hypertrophy.
 
+**Short / busy-day blocks?** See [Power Week Micro Sessions](../power-week-homegym-micro/) — 8–12 min blocks + standalone Legs & Desk-Break add-ons.
+
 ## Why this program
 
 - Strength first (heavy triples).
@@ -75,8 +77,8 @@ Use **hard sets** = work sets taken **~0–3 RIR** (exclude warm-ups and easy sk
 | Triceps | Tri extension **work** sets | Dip, bench, HSPU, muscle-up (1 indirect each) |
 | Biceps | Curl **work** sets | Chin-up, row, lever row (0.5 indirect per row set optional) |
 | Quads | BSS, sissy squat, split squat **work** sets | High pull (if quad-dominant variant) |
-| Hamstrings | Nordic **work** sets (Pull B); rings leg curl **work** sets (Mini Legs B or extra session) | — |
-| Calves | Mini Legs A calf work, or low-step work **work** sets | Jumping jacks (conditioning—not a hypertrophy set unless RPE high) |
+| Hamstrings | Nordic **work** sets (Pull B); rings leg curl **work** sets (Add-On: Legs B in [Power Week Micro Sessions](../power-week-homegym-micro/) or extra session) | — |
+| Calves | Add-On: Legs A calf work in [Power Week Micro Sessions](../power-week-homegym-micro/), or low-step **work** sets | Jumping jacks (conditioning—not a hypertrophy set unless RPE high) |
 | Abs | Crunch, L-sit, V-up **work** sets | Hollow rock (time @ effort) |
 
 **Target:** after counting, aim **~10–16 hard sets / week / major muscle** for hypertrophy emphasis; **deload** or drop a set if recovery lags (`research/population-specific.md`).
@@ -187,18 +189,17 @@ Planned deloads help **fatigue**; they may **not** maximize **peak strength** in
 - **Power:** Barbell Bench Press (2 s pause on chest) — 3x3
   - _Warm-up: empty bar × 8–10, then ~50% × 3, ~70% × 2, then work sets._
   - _Rest 3–4 min. Aligns with compound-first strength work (see research/exercise-selection-technique)._
-- **Handstand skill giant set**
-  - D1: Chest-to-Wall Handstand Hold — 3×20–30 s
-  - D2: Wall Walks — 3x3
-  - D3: Freestanding Handstand Hold — 3×15 s
-  - _D1 → D2 → D3 with minimal rest; **60–75 s** after D3 before the next round. Chest stays close to the wall on D1; keep D2 controlled and regress to Wall Handstand Shoulder Taps — 3x6–10 total if needed; clean line on D3._
-- **Hypertrophy + Abs (Gym Monster 2)** — *straight sets; no hypertrophy supersets on Push B*
+- **Handstand skill block**
+  - D1: Freestanding Handstand Hold — 3×15 s *(first while fresh, straight sets, 60 s rest)*
+  - Pair D2: Wall Walks — 3x3 → D3: Chest-to-Wall Handstand Hold — 3×20–30 s
+  - _Run Freestanding first while fresh, then D2 → D3 with minimal rest; **60–75 s** after D3 before the next round. Keep D2 controlled (regress to Wall Handstand Shoulder Taps — 3x6–10 total if needed); chest stays close to the wall on D3._
+- **Hypertrophy + Abs (Gym Monster 2)**
   - **H1:** Standing Cable Y-Raise — 3x12
     _Straight sets; **60–75 s** between sets._
   - **H2:** **Incline Bench Press (Cable, GM2)** — 3x12
-    _Straight sets after Y-raise; **60–75 s** between sets. Hamstrings: Nordic on Pull B; hammer curl: optional **Mini Push C** if you want extra arm volume._
-  - **Overhead Triceps Extension (Cable)** — 3x15  
-    _Single; **60–75 s** between sets._
+    _Straight sets after Y-raise; **60–75 s** between sets. Hamstrings: Nordic on Pull B; extra leg work: [Power Week Micro Sessions](../power-week-homegym-micro/) (Add-On: Legs A / Legs B)._
+  - **H3a:** Overhead Triceps Extension (Cable) — 3x15 → **H3b:** Hammer Curl (Cable) — 3x12
+    _Same GM2 tricep rope (height-only change, antagonist pair — 2nd weekly direct biceps slot); **60–75 s** after H3b._
   - Sevens — 1 circuit
     _Single._
 
@@ -250,7 +251,7 @@ _If a listed skill exceeds your level, select the appropriate progression ladder
 - **Push A:** Weighted Dip; Iron Cross Hold Progression; Pike Handstand Push-Up (elevated feet); Sissy Squat (weighted/BW); Seated Dual-Handle Shoulder Press (GM2); Lateral Raise (Cable, GM2); Supine Dual-Handle Chest Fly (GM2); Prone Incline Dual-Handle Triceps Kickback (Floor); Hollow Body Rock.
 - **Pull A:** Weighted Pull-Up; Front Lever Hold; Band-assisted High Pull-Up; Ring Row; Face Pull (GM2); Cable Row (GM2); Bicep Curl (Cable, GM2); Sevens.
 - **Conditioning:** Ring Row; Band Overhead Press; Bodyweight Split Squat; Hollow Body Rock; Jumping Jacks; Band Straight-Arm Pulldown; L-Sit Hold; V-Ups.
-- **Push B:** Barbell Bench Press (pause); Chest-to-Wall Handstand Hold; Wall Walks; Freestanding Handstand Hold; Standing Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension (GM2); Sevens.
+- **Push B:** Barbell Bench Press (pause); Freestanding Handstand Hold; Wall Walks; Chest-to-Wall Handstand Hold; Standing Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension (GM2); Hammer Curl (Cable, GM2); Sevens.
 - **Pull B:** Muscle-Up; Archer Pull-Ups; Back Lever Tuck Hold; Nordic Curl; Seated Cable Row Wide Grip (GM2); Reverse Fly (GM2); Reverse Grip Lat Pulldown (Cable, GM2); Sevens.
 
 ## Key notes (selected)
@@ -299,7 +300,7 @@ _If a listed skill exceeds your level, select the appropriate progression ladder
 - Do calisthenics skills first (outside), then move to GM2 and complete the hypertrophy block **and Push A abs** without going back to the calisthenics station.
 - **Pull A:** Face Pull; Cable Row; Bicep Curl (Cable); Sevens.
 - **Push A:** Sissy Squat; Seated Dual-Handle Shoulder Press; Lateral Raise (Cable); Supine Dual-Handle Chest Fly; Prone Incline Dual-Handle Triceps Kickback (Floor); Hollow Body Rock (floor at GM2).
-- **Push B:** Standing Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension; Sevens.
+- **Push B:** Standing Cable Y-Raise; Incline Bench Press (Cable, GM2); Overhead Triceps Extension; Hammer Curl (Cable, GM2); Sevens.
 - **Pull B:** Seated Cable Row (Wide Grip); Reverse Fly; Reverse Grip Lat Pulldown; Sevens (paired blocks per day summary).
 
 ### Weekly hypertrophy balance (direct sets, Power Week)
@@ -312,7 +313,7 @@ Approximate **hard sets per week** from GM2/cable work alone (power + skills add
 | Back / lats | — | — | Row | Row, high row | Ring row, band pulldown |
 | Shoulders (incl. rear) | Lateral raise | Y-raise | Face pull | Rev fly | Band OH press |
 | Triceps | OH extension | OH extension | — | — | — |
-| Biceps | — | — (optional Mini Push C) | Cable curl | — | — |
+| Biceps | — | Hammer curl (paired w/ OH tri) | Cable curl | — | — |
 | Quads | BSS, sissy squat | — | Split squat | — | Split squat |
 | Hamstrings | — | — | — | Nordic (skill) | — |
 | Calves | — | — | — | — | Jumping jacks* |

@@ -4,8 +4,7 @@
   "apiKeyEnv": "HEVY_API_KEY_KHOIPHAN21",
   "routineFolder": "Push-Pull Home Gym",
   "docs": [
-    "index.md",
-    "mini-routines.md"
+    "index.md"
   ],
   "exerciseSlugs": [
     "archer-pull-ups",

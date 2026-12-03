@@ -1,21 +1,21 @@
 # Hevy sync status — push-pull-homegym
 
-**Generated:** 2026-06-18T02:48:42.700Z
+**Generated:** 2026-12-03T12:13:15.827Z
 
 | Metric | Count |
 |--------|------:|
 | Program exercise slugs | 35 |
-| Matched to Hevy | 34 |
-| To create on Hevy | 1 |
+| Matched to Hevy | 35 |
+| To create on Hevy | 0 |
 | Map errors | 0 |
 
 ## Exercises to create
 
-
+_None — all slugs matched or listed in `custom-exercises.json`._
 
 | Repo title | Slug | File | Note |
 |------------|------|------|------|
-| Standing Cable Y-Raise | `standing-cable-y-raise` | `exercises/standing-cable-y-raise.md` |  |
+
 
 ## Matched
 
@@ -40,6 +40,7 @@
 | Nordic Curl | Nordic Hamstrings Curls | 108D7A14 | 90% |
 | Overhead Band Triceps Extension | Overhead Triceps Extension (Cable) | B5EFBF9C | 97% |
 | Pike Handstand Push-Up | Pike Handstand Push-Up (elevated feet) | a416a14b-519b-4a6a-b7b6-949c3fb25997 | 100% |
+| Standing Cable Y-Raise | Standing Cable Y-Raise | 1579a463-3c6d-4e61-b9fe-80b0d1cfa1b7 | 100% |
 | Prone Incline Dual Handle Triceps Kickback Floor | Prone Incline Dual-Handle Triceps Kickback (Floor) | 230db9e3-3129-4208-a0e6-88a2dc606866 | 100% |
 | Reverse Grip Lat Pulldown (Cable) | Reverse Grip Lat Pulldown (Cable) | 046E25A2 | 100% |
 | Rings Hamstring Curl | Hamstring Curl (Rings) | b5440ed7-2280-4148-a624-fef61482edba | 100% |
