@@ -38,16 +38,6 @@
       "triceps"
     ]
   },
-  "bulgarian-split-squat-cable-gm2": {
-    "title": "Bulgarian Split Squat (Cable, Gym Monster 2)",
-    "exerciseType": "weight_reps",
-    "equipmentCategory": "machine",
-    "muscleGroup": "quadriceps",
-    "otherMuscles": [
-      "glutes",
-      "hamstrings"
-    ]
-  },
   "chest-to-wall-handstand-hold": {
     "title": "Chest-to-Wall Handstand Hold",
     "exerciseType": "duration",
@@ -109,13 +99,6 @@
     "otherMuscles": [
       "biceps"
     ]
-  },
-  "rings-hamstring-curl": {
-    "title": "Hamstring Curl (Rings)",
-    "exerciseType": "reps_only",
-    "equipmentCategory": "suspension",
-    "muscleGroup": "hamstrings",
-    "otherMuscles": []
   },
   "seated-dual-handle-shoulder-press": {
     "title": "Seated Dual-Handle Shoulder Press",

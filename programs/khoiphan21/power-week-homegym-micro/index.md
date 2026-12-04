@@ -2,7 +2,11 @@
 
 Short, modular Hevy routines for fitting the [Push–Pull Home Gym](../push-pull-homegym/) Power Week around long coding days. This is the single mini-routine system in the repo and Hevy — the older **Mini Routines** folder is retired (delete the `Mini Routines` folder manually in the Hevy app).
 
-All 23 routines live in the **Power Week Micro Sessions** Hevy folder and reuse the exact same exercise templates as the main Power Week program for continuous weight and rep tracking.
+All 16 day-block routines live in the **Power Week Micro Sessions** Hevy folder and reuse the exact same exercise templates as the main Power Week program for continuous weight and rep tracking.
+
+For easier browsing in Hevy, standalone legs & desk-break sessions and weekly runs live in their own folders:
+- **[Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)** (Hevy folder: **`Add-Ons & Desk Breaks`**) — `Legs A (BSS & Calves)`, `Legs B (Sissy & Ham Curl)`, `Desk Break: Handstands`, `Desk Break: Core (L-Sit & Sevens)`
+- **[Running](../running/)** (Hevy folder: **`Running`**) — `Running: Easy (25 min)`, `Running: Quality (30 min Intervals)`, `Running: Sunday 5K`
 
 ## How to use (Block 1 anchor + flexible add-ons)
 
@@ -14,16 +18,16 @@ When time is tight, protect **Block 1** (`7 min` warm-up + heavy `3x3` power lif
    - **Day 2: Pull A - B3 (Face Pull & Row)** — `Face Pull` + `Seated Cable Row - Bar Grip`
    - **Day 5: Pull B - B3 (Wide Row & Reverse Fly)** — `Seated Cable Row - Bar Wide Grip` + `Rear Delt Reverse Fly (Cable)`
    - **Day 4: Push B - B3 (Y-Raise & Incline)** — `Standing Cable Y-Raise` + `Incline Bench Press (Cable, Gym Monster 2)`
-2. **Lower body (aim for 1–2×/week, ideally Mon or Thu away from hard runs):**
-   - **Add-On: Legs A (BSS & Calves)** — `Bulgarian Split Squat (Cable, Gym Monster 2)` + `Standing Calf Raise`
-   - **Add-On: Legs B (Sissy & Ham Curl)** — `Sissy Squat (Weighted)` + `Hamstring Curl (Rings)`
+2. **Lower body (aim for 1–2×/week, ideally Mon or Thu away from hard runs — in [Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)):**
+   - **Legs A (BSS & Calves)** — `Bulgarian Split Squat (Cable, Gym Monster 2)` + `Standing Calf Raise`
+   - **Legs B (Sissy & Ham Curl)** — `Sissy Squat (Weighted)` + `Hamstring Curl (Rings)`
    - Per [concurrent training guidance](../../../research/periodization-programming.md), slotting leg add-ons on **Monday or Thursday** keeps lower-body fatigue away from Friday's Quality Run and Sunday's 5K.
 
 ### Priority 2 add-ons (low-fatigue hypertrophy & desk breaks)
 
 - **Day 1: Push A - B3 (Shoulders)**, **Day 1: Push A - B4 (Chest, Tri & Hollow)**
 - **Day 2: Pull A - B4 (Biceps & Sevens)**, **Day 4: Push B - B4 (Arms & Sevens)**, **Day 5: Pull B - B4 (Rev Pulldown & Sevens)**
-- **Desk Break: Handstands**, **Desk Break: Core (L-Sit & Sevens)** — zero GM2 setup, designed to run cold between work blocks.
+- **Desk Break: Handstands**, **Desk Break: Core (L-Sit & Sevens)** (in [Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)) — zero GM2 setup, designed to run cold between work blocks.
 
 ### Block 2 skills guidance (tendon safety)
 
@@ -34,13 +38,13 @@ When time is tight, protect **Block 1** (`7 min` warm-up + heavy `3x3` power lif
 
 | Day | Plan |
 |---|---|
-| **Monday** | **Day 1: Push A** (B1–B4) — ideal slot for **Add-On: Legs A** or **Legs B** |
-| **Tuesday** | **Day 2: Pull A** (B1–B4), then **Running: Easy (25 min)** later if recovery is good |
-| **Wednesday** | Recovery, walking, mobility, or a **Desk Break** (Handstands / Core) |
-| **Thursday** | **Day 4: Push B** (B1–B4) — ideal slot for **Add-On: Legs A** or **Legs B** |
-| **Friday** | **Running: Quality (30 min Intervals)** |
+| **Monday** | **Day 1: Push A** (B1–B4) — ideal slot for **Legs A** or **Legs B** ([Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)) |
+| **Tuesday** | **Day 2: Pull A** (B1–B4), then **Running: Easy (25 min)** ([Running](../running/)) later if recovery is good |
+| **Wednesday** | Recovery, walking, mobility, or a **Desk Break** ([Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)) |
+| **Thursday** | **Day 4: Push B** (B1–B4) — ideal slot for **Legs A** or **Legs B** ([Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)) |
+| **Friday** | **Running: Quality (30 min Intervals)** ([Running](../running/)) |
 | **Saturday** | **Day 5: Pull B** (B1–B4) |
-| **Sunday** | **Running: Sunday 5K** |
+| **Sunday** | **Running: Sunday 5K** ([Running](../running/)) |
 
 Complete the blocks in order when running a full day; use the [full Push–Pull Home Gym](../push-pull-homegym/) routines whenever you have one uninterrupted session.
 
@@ -143,47 +147,7 @@ Complete the blocks in order when running a full day; use the [full Push–Pull 
 
 ---
 
-## Standalone Add-Ons & Desk Breaks
+## Related folders
 
-### Add-On: Legs A (BSS & Calves)
-
-*Priority 1 lower-body add-on. ~10–12 min. Best slotted on Monday or Thursday away from Friday Quality & Sunday 5K.*
-
-- Warm-up: `1×10` bodyweight squats + `1×8` light cable feeler
-- Superset, rest `60–75 s` after calves:
-  - `Bulgarian Split Squat (Cable, Gym Monster 2)` — `1 warm-up ×8` + `3×8/side` @ RPE 8–9 (GM2 floor platform + Smart PowerGrip handle, same-side hand as front leg)
-  - `Standing Calf Raise` — `3×12` @ RPE 8–9 (floor or low block, full bottom stretch + pause)
-
-### Add-On: Legs B (Sissy & Ham Curl)
-
-*Priority 1 lower-body add-on (antagonist quad + hamstring pair, zero GM2 setup). ~10–12 min. Best slotted on Monday or Thursday.*
-
-- Warm-up: `1×10` bodyweight squats + `1×10` light sissy feeler
-- Superset, rest `60–75 s` after hamstring curls:
-  - `Sissy Squat (Weighted)` — `1 warm-up ×10` + `3×12` @ RPE 8–9
-  - `Hamstring Curl (Rings)` — `3×12` @ RPE 8–9 (supine bridge on floor, heels in rings)
-
-### Desk Break: Handstands
-
-*Zero GM2 setup. ~8–10 min.*
-
-- Warm-up (~2 min): wrist circles/leans + `1×10` band dislocates + `1×10 s` kick-up feeler
-- Straight sets (fresh balance first), rest `60–75 s`:
-  - `Freestanding Handstand Hold` — `1×10 s` feeler + `3×15 s` clean balance attempts
-  - `Chest-to-Wall Handstand Hold` — `3×25 s` clean hollow line
-
-### Desk Break: Core (L-Sit & Sevens)
-
-*Zero GM2 setup. ~6–8 min.*
-
-- Straight sets, rest `60 s`:
-  - `L-Sit Hold` (floor or low bars) — `3×15 s` submaximal, clean lockouts
-  - `Sevens` — `1 circuit` controlled (`7` leg raises → `7` bicycle crunches → `7` leg raises → `7` bicycle crunches → `7 s` boat hold → `7` leg raises → `7` side-to-side toe touches → `7` leg raises → `7` side-to-side toe touches → `7 s` boat hold)
-
----
-
-## Running
-
-- **Running: Easy (25 min):** ~25 min conversational running (`1500 s` target). Build within 20–30 min gradually; log actual distance and duration.
-- **Running: Quality (30 min Intervals):** ~30 min total (`1800 s` target): `10 min` easy warm-up → `6 × (1 min strong + 2 min easy)` → easy cooldown.
-- **Running: Sunday 5K:** `5,000 m` at an easy-to-steady controlled effort rather than racing every week.
+- **[Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/)** — `Legs A (BSS & Calves)`, `Legs B (Sissy & Ham Curl)`, `Desk Break: Handstands`, `Desk Break: Core (L-Sit & Sevens)`
+- **[Running](../running/)** — `Running: Easy (25 min)`, `Running: Quality (30 min Intervals)`, `Running: Sunday 5K`

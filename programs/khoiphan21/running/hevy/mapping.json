@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-04T05:24:16.084Z",
+  "programSlugs": [
+    "running"
+  ],
+  "matched": 1,
+  "toCreate": [],
+  "mapping": [
+    {
+      "slug": "running",
+      "repoTitle": "Running",
+      "hevyId": "AC1BB830",
+      "hevyTitle": "Running",
+      "matchScore": 1
+    }
+  ]
+}

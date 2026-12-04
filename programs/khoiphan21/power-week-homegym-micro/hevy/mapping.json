@@ -1,42 +1,38 @@
 {
-  "generatedAt": "2026-12-03T12:14:08.656Z",
+  "generatedAt": "2026-12-04T05:23:27.596Z",
   "programSlugs": [
     "archer-pull-ups",
     "back-lever-tuck-hold",
     "band-assisted-high-pull-up",
     "bar-muscle-up",
     "barbell-bench-press",
-    "bulgarian-split-squat-cable-gm2",
     "cable-lateral-raise",
     "chest-to-wall-handstand-hold",
     "freestanding-handstand-hold",
     "hollow-body-rock",
     "incline-bench-press-cable-gm2",
     "iron-cross-hold-progression",
-    "l-sit-hold",
     "nordic-curl",
     "pike-handstand-push-up",
     "prone-incline-dual-handle-triceps-kickback-floor",
     "reverse-grip-lat-pulldown-cable",
     "ring-row",
-    "rings-hamstring-curl",
     "seated-dual-handle-shoulder-press",
     "sevens",
     "sissy-squat-weighted",
     "standing-cable-y-raise",
-    "standing-calf-raise",
     "supine-dual-handle-chest-fly",
     "wall-walks",
     "warmup-general-power-week",
     "weighted-dip",
     "weighted-pull-up"
   ],
-  "matched": 29,
+  "matched": 25,
   "toCreate": [],
   "mapping": [
     {
       "slug": "archer-pull-ups",
-      "repoTitle": "Archer Pull-Up",
+      "repoTitle": "Archer or Typewriter Pull-Ups",
       "hevyId": "cd92a721-419c-4693-9362-f642a5244143",
       "hevyTitle": "Archer Pull-Up",
       "matchScore": 1
@@ -67,13 +63,6 @@
       "repoTitle": "Barbell Bench Press",
       "hevyId": "79D0BB3A",
       "hevyTitle": "Bench Press (Barbell)",
-      "matchScore": 1
-    },
-    {
-      "slug": "bulgarian-split-squat-cable-gm2",
-      "repoTitle": "Bulgarian Split Squat (Cable, Gym Monster 2)",
-      "hevyId": "5191953b-d4ba-4633-a1a3-29757dfdad46",
-      "hevyTitle": "Bulgarian Split Squat (Cable, Gym Monster 2)",
       "matchScore": 1
     },
     {
@@ -119,13 +108,6 @@
       "matchScore": 1
     },
     {
-      "slug": "l-sit-hold",
-      "repoTitle": "L-Sit Hold",
-      "hevyId": "6D54A050",
-      "hevyTitle": "L-Sit Hold",
-      "matchScore": 1
-    },
-    {
       "slug": "nordic-curl",
       "repoTitle": "Nordic Curl",
       "hevyId": "108D7A14",
@@ -134,14 +116,14 @@
     },
     {
       "slug": "pike-handstand-push-up",
-      "repoTitle": "Pike Handstand Push-Up (elevated feet)",
+      "repoTitle": "Pike Handstand Push-Up",
       "hevyId": "a416a14b-519b-4a6a-b7b6-949c3fb25997",
       "hevyTitle": "Pike Handstand Push-Up (elevated feet)",
       "matchScore": 1
     },
     {
       "slug": "prone-incline-dual-handle-triceps-kickback-floor",
-      "repoTitle": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
+      "repoTitle": "Prone Incline Dual Handle Triceps Kickback Floor",
       "hevyId": "230db9e3-3129-4208-a0e6-88a2dc606866",
       "hevyTitle": "Prone Incline Dual-Handle Triceps Kickback (Floor)",
       "matchScore": 1
@@ -161,15 +143,8 @@
       "matchScore": 1
     },
     {
-      "slug": "rings-hamstring-curl",
-      "repoTitle": "Hamstring Curl (Rings)",
-      "hevyId": "b5440ed7-2280-4148-a624-fef61482edba",
-      "hevyTitle": "Hamstring Curl (Rings)",
-      "matchScore": 1
-    },
-    {
       "slug": "seated-dual-handle-shoulder-press",
-      "repoTitle": "Seated Dual-Handle Shoulder Press",
+      "repoTitle": "Seated Dual Handle Shoulder Press",
       "hevyId": "774fc480-3aca-4ada-9af9-7a819378aac5",
       "hevyTitle": "Seated Dual-Handle Shoulder Press",
       "matchScore": 1
@@ -196,15 +171,8 @@
       "matchScore": 1
     },
     {
-      "slug": "standing-calf-raise",
-      "repoTitle": "Standing Calf Raise",
-      "hevyId": "06745E58",
-      "hevyTitle": "Standing Calf Raise",
-      "matchScore": 1
-    },
-    {
       "slug": "supine-dual-handle-chest-fly",
-      "repoTitle": "Supine Dual-Handle Chest Fly",
+      "repoTitle": "Supine Dual Handle Chest Fly",
       "hevyId": "1082a484-f9f5-44f6-97f0-be76223b87c1",
       "hevyTitle": "Supine Dual-Handle Chest Fly",
       "matchScore": 1
@@ -218,7 +186,7 @@
     },
     {
       "slug": "warmup-general-power-week",
-      "repoTitle": "Warmup: General - Power Week",
+      "repoTitle": "Warmup General Power Week",
       "hevyId": "04239eef-517b-4299-905a-275cc4c5125f",
       "hevyTitle": "Warmup: General - Power Week",
       "matchScore": 1

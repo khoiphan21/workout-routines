@@ -9,4 +9,4 @@ Gastrocnemius work on the floor, a low block, or the edge of your bench—no sta
 
 ## Prescription
 
-- **Power Week:** use **Add-On: Legs A (BSS & Calves)** in [Power Week Micro Sessions](../programs/khoiphan21/power-week-homegym-micro/) (or another leg day) for calf volume; main Push/Pull Power Week routines no longer pair calves with lateral raise.
+- **Power Week:** use **Legs A (BSS & Calves)** in [Add-Ons & Desk Breaks](../programs/khoiphan21/add-ons-and-desk-breaks/) (or another leg day) for calf volume; main Push/Pull Power Week routines no longer pair calves with lateral raise.

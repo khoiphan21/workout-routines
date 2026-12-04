@@ -1,0 +1,88 @@
+{
+  "fetchedAt": "2026-12-04T05:24:24.225Z",
+  "source": "programs/khoiphan21/running",
+  "count": 3,
+  "data": [
+    {
+      "id": "748d6190-9f8e-4e8a-8dd6-1f498dc49a35",
+      "title": "Running: Easy (25 min)",
+      "folder_id": 4275510,
+      "notes": "Conversational easy run (~25 min; build within 20-30 min gradually).",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Running",
+          "notes": "Target ~25 min conversational easy run (build within 20-30 min gradually). Log actual distance and duration.",
+          "exercise_template_id": "AC1BB830",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 1500,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        }
+      ]
+    },
+    {
+      "id": "a04f2a71-c162-4466-a8c2-bb4ab9b4284d",
+      "title": "Running: Quality (30 min Intervals)",
+      "folder_id": 4275510,
+      "notes": "30 min total: 10 min easy warm-up -> 6 rounds of (1 min strong + 2 min easy) -> easy cooldown.",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Running",
+          "notes": "~30 min total: 10 min easy -> 6 rounds of (1 min strong + 2 min easy) -> easy cooldown. Log actual distance and duration.",
+          "exercise_template_id": "AC1BB830",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": null,
+              "duration_seconds": 1800,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        }
+      ]
+    },
+    {
+      "id": "dc1a81f0-54aa-4d75-b430-3f42bc2f28f3",
+      "title": "Running: Sunday 5K",
+      "folder_id": 4275510,
+      "notes": "5,000 m at an easy-to-steady controlled effort (not an all-out race every week).",
+      "exercises": [
+        {
+          "index": 0,
+          "title": "Running",
+          "notes": "Target 5,000 m at an easy-to-steady controlled effort (not an all-out race every week). Log actual time.",
+          "exercise_template_id": "AC1BB830",
+          "superset_id": null,
+          "sets": [
+            {
+              "index": 0,
+              "type": "normal",
+              "weight_kg": null,
+              "reps": null,
+              "distance_meters": 5000,
+              "duration_seconds": null,
+              "custom_metric": null
+            }
+          ],
+          "rest_seconds": 0
+        }
+      ]
+    }
+  ]
+}

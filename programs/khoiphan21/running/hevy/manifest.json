@@ -1,0 +1,12 @@
+{
+  "id": "running",
+  "account": "khoiphan21",
+  "apiKeyEnv": "HEVY_API_KEY_KHOIPHAN21",
+  "routineFolder": "Running",
+  "docs": [
+    "index.md"
+  ],
+  "exerciseSlugs": [
+    "running"
+  ]
+}

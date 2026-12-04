@@ -6,7 +6,7 @@ A 5-day split built for a **calisthenics station** (bar, rings, bench, bands) pl
 
 **Commercial gym (World Gym)?** See [Push–Pull @ World Gym](../push-pull-world-gym/) — Pull B with muscle-up power and commercial cable hypertrophy.
 
-**Short / busy-day blocks?** See [Power Week Micro Sessions](../power-week-homegym-micro/) — 8–12 min blocks + standalone Legs & Desk-Break add-ons.
+**Short / busy-day blocks?** See [Power Week Micro Sessions](../power-week-homegym-micro/) (16 day blocks), [Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/) (Legs A/B, Handstands, Core), and [Running](../running/).
 
 ## Why this program
 
@@ -77,8 +77,8 @@ Use **hard sets** = work sets taken **~0–3 RIR** (exclude warm-ups and easy sk
 | Triceps | Tri extension **work** sets | Dip, bench, HSPU, muscle-up (1 indirect each) |
 | Biceps | Curl **work** sets | Chin-up, row, lever row (0.5 indirect per row set optional) |
 | Quads | BSS, sissy squat, split squat **work** sets | High pull (if quad-dominant variant) |
-| Hamstrings | Nordic **work** sets (Pull B); rings leg curl **work** sets (Add-On: Legs B in [Power Week Micro Sessions](../power-week-homegym-micro/) or extra session) | — |
-| Calves | Add-On: Legs A calf work in [Power Week Micro Sessions](../power-week-homegym-micro/), or low-step **work** sets | Jumping jacks (conditioning—not a hypertrophy set unless RPE high) |
+| Hamstrings | Nordic **work** sets (Pull B); rings leg curl **work** sets (Legs B (Sissy & Ham Curl) in [Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/) or extra session) | — |
+| Calves | Legs A (BSS & Calves) calf work in [Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/), or low-step **work** sets | Jumping jacks (conditioning—not a hypertrophy set unless RPE high) |
 | Abs | Crunch, L-sit, V-up **work** sets | Hollow rock (time @ effort) |
 
 **Target:** after counting, aim **~10–16 hard sets / week / major muscle** for hypertrophy emphasis; **deload** or drop a set if recovery lags (`research/population-specific.md`).
@@ -197,7 +197,7 @@ Planned deloads help **fatigue**; they may **not** maximize **peak strength** in
   - **H1:** Standing Cable Y-Raise — 3x12
     _Straight sets; **60–75 s** between sets._
   - **H2:** **Incline Bench Press (Cable, GM2)** — 3x12
-    _Straight sets after Y-raise; **60–75 s** between sets. Hamstrings: Nordic on Pull B; extra leg work: [Power Week Micro Sessions](../power-week-homegym-micro/) (Add-On: Legs A / Legs B)._
+    _Straight sets after Y-raise; **60–75 s** between sets. Hamstrings: Nordic on Pull B; extra leg work: [Add-Ons & Desk Breaks](../add-ons-and-desk-breaks/) (Legs A (BSS & Calves) / Legs B (Sissy & Ham Curl))._
   - **H3a:** Overhead Triceps Extension (Cable) — 3x15 → **H3b:** Hammer Curl (Cable) — 3x12
     _Same GM2 tricep rope (height-only change, antagonist pair — 2nd weekly direct biceps slot); **60–75 s** after H3b._
   - Sevens — 1 circuit

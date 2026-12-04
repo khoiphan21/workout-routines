@@ -1,0 +1,19 @@
+{
+  "id": "add-ons-and-desk-breaks",
+  "account": "khoiphan21",
+  "apiKeyEnv": "HEVY_API_KEY_KHOIPHAN21",
+  "routineFolder": "Add-Ons & Desk Breaks",
+  "docs": [
+    "index.md"
+  ],
+  "exerciseSlugs": [
+    "bulgarian-split-squat-cable-gm2",
+    "chest-to-wall-handstand-hold",
+    "freestanding-handstand-hold",
+    "l-sit-hold",
+    "rings-hamstring-curl",
+    "sevens",
+    "sissy-squat-weighted",
+    "standing-calf-raise"
+  ]
+}
