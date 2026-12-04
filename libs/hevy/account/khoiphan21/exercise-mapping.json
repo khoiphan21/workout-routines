@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T12:14:32.108Z",
+  "generatedAt": "2026-12-04T05:24:24.232Z",
   "hevyTemplateCount": 457,
   "repoExerciseCount": 49,
-  "matched": 73,
+  "matched": 74,
   "toCreate": [],
   "mapping": [
     {
@@ -359,7 +359,7 @@
     },
     {
       "slug": "rings-hamstring-curl",
-      "repoTitle": "Rings Hamstring Curl",
+      "repoTitle": "Hamstring Curl (Rings)",
       "hevyId": "b5440ed7-2280-4148-a624-fef61482edba",
       "hevyTitle": "Hamstring Curl (Rings)",
       "matchScore": 1
@@ -369,6 +369,13 @@
       "repoTitle": "Romanian Deadlift (Smith Machine)",
       "hevyId": "b4de0063-69bc-4bfe-a27b-1d8815fe5280",
       "hevyTitle": "Romanian Deadlift (Smith Machine)",
+      "matchScore": 1
+    },
+    {
+      "slug": "running",
+      "repoTitle": "Running",
+      "hevyId": "AC1BB830",
+      "hevyTitle": "Running",
       "matchScore": 1
     },
     {
